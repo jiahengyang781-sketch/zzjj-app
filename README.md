@@ -5,3 +5,4 @@
 在线打开：https://jiahengyang781-sketch.github.io/zzjj-app/
 
 单文件离线版保留在本地 C:\Users\25172\Desktop\政治经济学复习资料\网站\index.html，双击即可使用；掌握度和错题保存在浏览器本机。
+- 安卓安装包 APK：[zzjj-1.0.apk](https://jiahengyang781-sketch.github.io/zzjj-app/zzjj-1.0.apk)
