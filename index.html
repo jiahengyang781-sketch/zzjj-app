@@ -1,0 +1,743 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#9e2b25">
+<title>政治经济学 · 期末通关</title>
+<style>
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth}
+body{margin:0;background:#f4ecdd;color:#2b221b;font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei","Hiragino Sans GB",sans-serif;font-size:16px;line-height:1.7;padding-bottom:92px}
+#app{max-width:720px;margin:0 auto;padding:16px 14px 0}
+.top{display:flex;align-items:flex-end;justify-content:space-between;padding:4px 4px 14px}
+.brand{font-family:"Songti SC","STSong","SimSun",serif;font-weight:800;font-size:23px;letter-spacing:.5px;color:#7f1d1a;line-height:1.2}
+.brand small{display:block;margin-top:5px;font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;font-size:11px;font-weight:500;letter-spacing:1.5px;color:#8a7560}
+.term-tag{font-size:11px;font-weight:700;color:#9e2b25;background:#fff7e9;border:1px solid #e3c7a0;border-radius:999px;padding:4px 10px;letter-spacing:1px;white-space:nowrap}
+.hero{position:relative;overflow:hidden;background:linear-gradient(135deg,#a22f27 0%,#7c1a17 100%);color:#fff8ea;border-radius:24px;padding:22px 20px 20px;box-shadow:0 10px 24px rgba(126,26,23,.22);margin-bottom:16px}
+.hero:before{content:"";position:absolute;right:-36px;top:-46px;width:150px;height:150px;border-radius:50%;background:rgba(245,208,128,.16)}
+.hero:after{content:"";position:absolute;right:26px;bottom:-56px;width:110px;height:110px;border-radius:50%;border:18px solid rgba(245,208,128,.12)}
+.hero-kicker{position:relative;display:inline-block;font-size:11px;font-weight:700;letter-spacing:1.6px;color:#f6d69a;border:1px solid rgba(246,214,154,.45);border-radius:999px;padding:3px 9px;margin-bottom:10px}
+.hero h1{position:relative;font-family:"Songti SC","STSong","SimSun",serif;font-size:28px;line-height:1.35;margin:0 0 8px;font-weight:800;letter-spacing:.5px}
+.hero p{position:relative;margin:0 0 14px;font-size:14px;color:#f9e8c8;line-height:1.7}
+.hero-chips{position:relative;display:flex;flex-wrap:wrap;gap:7px;margin-bottom:16px}
+.hero-chips span{font-size:12px;background:rgba(255,248,234,.13);border:1px solid rgba(255,248,234,.22);border-radius:999px;padding:3px 10px;color:#fff1d6}
+.hero-progress{position:relative;background:rgba(255,248,234,.1);border-radius:14px;padding:11px 12px;margin-bottom:14px}
+.progress-label{display:flex;justify-content:space-between;align-items:center;font-size:12px;color:#ffeccd;margin-bottom:7px}
+.progress-label b{color:#fff;font-size:13px}
+.bar{height:8px;background:rgba(255,255,255,.18);border-radius:999px;overflow:hidden}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,#f4cd83,#ffdf9e);border-radius:999px;transition:width .35s ease}
+.hero-actions{position:relative;display:flex;gap:9px;flex-wrap:wrap}
+.hero-actions button{flex:1;min-width:130px;border:0;border-radius:12px;padding:11px 12px;font:inherit;font-size:14px;font-weight:700;cursor:pointer;background:#fff7e9;color:#8b1f1a;box-shadow:0 3px 0 rgba(0,0,0,.12)}
+.hero-actions button.ghost{background:rgba(255,248,234,.08);color:#fff1d6;border:1px solid rgba(255,248,234,.3);box-shadow:none}
+.hero-actions button:active{transform:translateY(1px)}
+.card{background:#fffaf1;border:1px solid #eadbc4;border-radius:18px;padding:16px;margin-bottom:14px;box-shadow:0 4px 14px rgba(80,55,30,.05)}
+.card h2{font-family:"Songti SC","STSong","SimSun",serif;font-size:20px;margin:0 0 4px;color:#3b2a1d}
+.card h3{font-family:"Songti SC","STSong","SimSun",serif;font-size:18px;margin:0 0 8px;color:#3b2a1d}
+.section-head{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:8px 2px 4px}
+.section-head h2{font-family:"Songti SC","STSong","SimSun",serif;font-size:22px;margin:0;color:#3b2a1d}
+.section-sub{margin:0 4px 12px;color:#7c6a55;font-size:13px}
+.count-pill{font-size:12px;font-weight:700;color:#9e2b25;background:#fbead0;border-radius:999px;padding:3px 10px;white-space:nowrap}
+.exam-row{display:flex;align-items:center;gap:8px;padding:9px 0;border-bottom:1px dashed #e7d7bd;font-size:14px}
+.exam-row:last-child{border-bottom:0}
+.exam-row span{flex:1;color:#3b2a1d;font-weight:600}
+.exam-row em{font-style:normal;color:#8a7560;font-size:13px;white-space:nowrap}
+.exam-row b{width:52px;text-align:right;color:#7f1d1a;white-space:nowrap}
+.exam-row.hot span:before{content:"★ ";color:#c58b2a;font-size:11px}
+.key-banner{margin-top:10px;background:#fdf0d9;border:1px solid #f0d8ae;border-radius:12px;padding:10px 12px;font-size:13px;color:#72511f;line-height:1.6}
+.key-banner b{color:#9e2b25}
+.route{display:flex;flex-direction:column;gap:8px}
+.route-step{display:flex;gap:10px;align-items:flex-start;padding:9px 0;border-bottom:1px dashed #e7d7bd}
+.route-step:last-child{border-bottom:0}
+.route-num{flex:0 0 26px;height:26px;border-radius:50%;background:#9e2b25;color:#fff7e9;font-weight:800;font-size:13px;display:flex;align-items:center;justify-content:center;margin-top:1px}
+.route-step h4{margin:0 0 2px;font-size:15px;color:#3b2a1d}
+.route-step p{margin:0;font-size:13px;color:#7c6a55;line-height:1.55}
+.home-grid{display:flex;gap:10px;flex-wrap:wrap}
+.home-grid button{flex:1;min-width:140px;border:1px solid #eadbc4;background:#fffaf1;border-radius:15px;padding:13px 12px;text-align:left;font:inherit;cursor:pointer;box-shadow:0 3px 10px rgba(80,55,30,.04)}
+.home-grid button b{display:block;color:#7f1d1a;font-size:15px;margin-bottom:2px}
+.home-grid button small{display:block;color:#84735e;font-size:12px;line-height:1.45}
+.filter-row{display:flex;gap:7px;flex-wrap:wrap;margin:12px 0 8px}
+.chip{border:1px solid #e3d2b7;background:#fffaf1;color:#806b53;border-radius:999px;padding:6px 13px;font:inherit;font-size:13px;font-weight:600;cursor:pointer}
+.chip.active{background:#9e2b25;border-color:#9e2b25;color:#fff7e9}
+.progress-wrap{display:flex;align-items:center;gap:10px;margin:4px 2px 12px;font-size:12px;color:#7c6a55}
+.progress-wrap .bar{flex:1;background:#eadbc4}
+.progress-wrap .bar i{background:linear-gradient(90deg,#c58b2a,#e0b15b)}
+.q-card{display:flex;align-items:flex-start;gap:11px;background:#fffaf1;border:1px solid #eadbc4;border-radius:16px;padding:13px 12px;margin-bottom:10px;box-shadow:0 3px 10px rgba(80,55,30,.04);cursor:pointer}
+.q-card:active{background:#fdf3e2}
+.q-num{flex:0 0 34px;height:34px;border-radius:50%;background:#f7e6cd;color:#8d2c22;font-weight:800;font-size:14px;display:flex;align-items:center;justify-content:center;margin-top:1px}
+.q-main{flex:1;min-width:0}
+.q-topic{font-size:11px;color:#a16c2d;font-weight:700;letter-spacing:.4px;margin-bottom:1px}
+.q-title{font-size:15px;line-height:1.55;color:#34271c;font-weight:600;margin-bottom:4px}
+.q-meta{font-size:12px;color:#93806a}
+.q-meta.known{color:#2f6b4f;font-weight:700}
+.q-meta.fuzzy{color:#a26920}
+.q-meta.unknown{color:#a13c32}
+.q-arrow{color:#c9b393;font-size:22px;line-height:1.2;padding-top:3px}
+.footnote{font-size:12px;color:#8f7c66;line-height:1.6;margin:6px 4px 16px}
+.back-btn{border:0;background:transparent;color:#8d2c22;font:inherit;font-size:14px;font-weight:700;padding:8px 2px 12px;cursor:pointer}
+.detail-card{background:#fffaf1;border:1px solid #eadbc4;border-radius:20px;padding:16px 15px;box-shadow:0 4px 14px rgba(80,55,30,.05);margin-bottom:14px}
+.detail-top{display:flex;align-items:center;flex-wrap:wrap;gap:7px;margin-bottom:9px}
+.q-num.big{flex:0 0 auto;width:auto;height:auto;border-radius:999px;padding:2px 10px;background:#9e2b25;color:#fff7e9;font-size:12px}
+.topic-pill{font-size:11px;font-weight:700;color:#8a5a1f;background:#f6e7cc;border-radius:999px;padding:2px 9px}
+.dup-pill{font-size:11px;font-weight:700;color:#2f6b4f;background:#e4f0e8;border-radius:999px;padding:2px 8px}
+.detail-q{font-family:"Songti SC","STSong","SimSun",serif;font-size:21px;line-height:1.5;margin:0 0 12px;color:#33251a}
+.idea{background:#fdf0d9;border-left:4px solid #c58b2a;border-radius:0 12px 12px 0;padding:10px 12px;font-size:14px;color:#6b4a1c;line-height:1.65;margin-bottom:14px}
+.idea b{color:#9e2b25}
+.sec{margin-top:15px}
+.sec-h{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:7px}
+.sec-h h3{margin:0;font-family:"Songti SC","STSong","SimSun",serif;font-size:18px;color:#4a3422}
+.mini-btn{border:1px solid #dcc6a5;background:#fbf2e3;color:#8b5b21;border-radius:999px;padding:3px 10px;font:inherit;font-size:12px;font-weight:700;cursor:pointer}
+.plain-text{font-size:15px;line-height:1.8;color:#3c2e21;margin:0}
+.locked{background:#f7eddd;border:1px dashed #d8bf9c;border-radius:13px;padding:22px 12px;text-align:center;color:#8a6a42;font-size:14px}
+.locked button{margin-top:8px;border:0;background:#9e2b25;color:#fff7e9;border-radius:10px;padding:8px 16px;font:inherit;font-size:14px;font-weight:700;cursor:pointer}
+.points-list{margin:0;padding-left:21px;font-size:14.5px;line-height:1.78;color:#3c2e21}
+.points-list li{margin-bottom:6px}
+.kw-row{display:flex;flex-wrap:wrap;gap:7px}
+.kw{font-size:12px;background:#f4ead9;border:1px solid #e6d6bc;border-radius:8px;padding:3px 8px;color:#7a5a30}
+.mnemonic{background:#eef4ee;border:1px solid #cfe0d2;border-radius:13px;padding:11px 13px;font-size:14px;line-height:1.7;color:#2c5a3e;margin-top:13px}
+.mnemonic b{display:block;font-size:12px;letter-spacing:1px;margin-bottom:2px;color:#3f7654}
+.pitfall{background:#fbeeea;border:1px solid #f0cfc5;border-radius:13px;padding:11px 13px;font-size:14px;line-height:1.7;color:#7c2d22;margin-top:10px}
+.pitfall b{display:block;font-size:12px;letter-spacing:1px;margin-bottom:2px;color:#a23a2c}
+.note-box{background:#f4f1ea;border:1px solid #ddd5c6;border-radius:13px;padding:11px 13px;font-size:13px;line-height:1.7;color:#655744;margin-top:10px}
+.mastery-box{margin-top:16px;padding-top:13px;border-top:1px dashed #e4d3ba}
+.mastery-title{font-size:13px;color:#7d6952;margin-bottom:8px;font-weight:600}
+.mastery-row{display:flex;gap:7px}
+.m-btn{flex:1;border:1px solid #dfccb0;background:#fbf3e5;color:#7b6245;border-radius:11px;padding:9px 4px;font:inherit;font-size:13px;font-weight:700;cursor:pointer}
+.m-btn.active{background:#9e2b25;border-color:#9e2b25;color:#fff7e9}
+.m-btn.active.fuzzy{background:#b67826;border-color:#b67826}
+.m-btn.active.unknown{background:#8c3a32;border-color:#8c3a32}
+.calc-card{background:#fffaf1;border:1px solid #eadbc4;border-radius:20px;padding:16px 14px;margin-bottom:16px;box-shadow:0 4px 14px rgba(80,55,30,.05)}
+.calc-tag{display:inline-block;font-size:11px;font-weight:800;letter-spacing:.6px;background:#9e2b25;color:#fff7e9;border-radius:999px;padding:3px 10px;margin-bottom:8px}
+.calc-card h3{font-family:"Songti SC","STSong","SimSun",serif;font-size:19px;margin:0 0 7px;color:#3b2a1d}
+.calc-q{font-size:14px;line-height:1.75;color:#3f3022;margin:0 0 9px}
+.data-box{background:#f7efe1;border:1px solid #e7d8c0;border-radius:12px;padding:10px 12px;font-size:13.5px;line-height:1.7;color:#4a3a29;margin:8px 0 10px}
+.data-box b{color:#8b2b23}
+.q-ask{font-size:14px;color:#3f3022;margin:8px 0 13px;line-height:1.7}
+.hint-box{background:#f2f7f2;border:1px dashed #bfd5c3;border-radius:12px;padding:10px 12px;font-size:13px;color:#3d6549;margin-bottom:10px}
+.step{background:#fcf5e9;border:1px solid #ecdcc4;border-radius:14px;padding:11px 12px;margin-bottom:9px}
+.step-title{font-size:13px;font-weight:800;color:#8d2c22;margin-bottom:5px}
+.formula-line{font-family:"Cambria Math","Times New Roman","Songti SC",serif;font-size:15.5px;font-weight:700;color:#3a2a1c;background:#fffaf1;border:1px solid #ecdfcc;border-radius:9px;padding:7px 10px;margin:5px 0 6px;overflow-wrap:anywhere;word-break:break-word;white-space:normal;line-height:1.65}
+.step-text{font-size:14px;line-height:1.72;color:#4b3b2c}
+.calc-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:11px}
+.calc-actions button{flex:1;min-width:112px;border:0;border-radius:11px;padding:10px 12px;font:inherit;font-size:14px;font-weight:700;cursor:pointer}
+.btn-primary{background:#9e2b25;color:#fff7e9}
+.btn-soft{background:#f6e7cc;color:#7d4d1a;border:1px solid #e6ceac!important}
+.calc-actions button:disabled{opacity:.45}
+.mem-card{padding:15px 14px}
+.mem-card h3{font-size:18px;margin:0 0 10px;color:#5a3220}
+.formula-item{background:#fcf5e9;border:1px solid #ecdcc4;border-radius:12px;padding:9px 11px;margin-bottom:8px}
+.formula-item .label{font-size:12px;font-weight:700;color:#9a5b23;margin-bottom:2px}
+.formula-item .expr{font-family:"Cambria Math","Times New Roman","Songti SC",serif;font-size:16.5px;font-weight:700;color:#3a2a1c;line-height:1.6}
+.formula-item .desc{font-size:12.5px;color:#7c6a55;line-height:1.55;margin-top:2px}
+.mini-list{margin:0;padding-left:20px;font-size:14.5px;line-height:1.78;color:#3c2e21}
+.mini-list li{margin-bottom:4px}
+.compare-table{width:100%;border-collapse:collapse;font-size:13px;line-height:1.6;margin-top:4px}
+.compare-table th,.compare-table td{border:1px solid #eadbc4;padding:7px 6px;text-align:left;vertical-align:top}
+.compare-table th{background:#f6e7cc;color:#6e4620;font-weight:700}
+.compare-table td:first-child{white-space:nowrap;color:#8a6a42;font-weight:700;background:#fcf6ec}
+.dist-grid{display:flex;flex-wrap:wrap;gap:7px}
+.dist-item{font-size:13px;font-weight:700;color:#7d4a1c;background:#f7e7cb;border-radius:10px;padding:7px 10px}
+.danger-list{margin:0;padding-left:20px;font-size:14px;line-height:1.75;color:#3c2e21}
+.danger-list li{margin-bottom:5px}
+.danger-list b{color:#9e2b25}
+.quiz-top{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:8px}
+.quiz-type{font-size:11px;font-weight:800;letter-spacing:.5px;padding:3px 9px;border-radius:999px;background:#f6e7cc;color:#8a5a1f}
+.quiz-count{font-size:12px;color:#8a7560}
+.quiz-progress{height:7px;background:#eadbc4;border-radius:999px;overflow:hidden;margin-bottom:13px}
+.quiz-progress i{display:block;height:100%;background:#9e2b25;border-radius:999px;transition:width .25s ease}
+.quiz-q{font-size:17px;line-height:1.65;font-weight:700;color:#33251a;margin:3px 0 13px}
+.opt{display:block;width:100%;text-align:left;border:1px solid #e3d2b7;background:#fffaf1;border-radius:13px;padding:11px 12px;margin-bottom:8px;font:inherit;font-size:14.5px;line-height:1.55;color:#3b2a1d;cursor:pointer}
+.opt:active{background:#fcf1de}
+.opt.correct{border-color:#4f8c69;background:#eaf4ed;color:#245a3b;font-weight:700}
+.opt.wrong{border-color:#d17a6b;background:#fbece8;color:#8f2f23;font-weight:700}
+.opt.dim{opacity:.62}
+.feedback{border-radius:13px;padding:11px 13px;font-size:14px;line-height:1.7;margin-top:4px}
+.feedback.ok{background:#eef6ef;border:1px solid #c6ddcb;color:#2a5a3c}
+.feedback.bad{background:#fbece8;border:1px solid #efcbc2;color:#7c2d22}
+.feedback b{display:block;margin-bottom:2px}
+.quiz-nav{display:flex;gap:8px;margin-top:12px}
+.quiz-nav button{flex:1;border:0;border-radius:12px;padding:11px 12px;font:inherit;font-size:14px;font-weight:700;cursor:pointer}
+.result-card{text-align:center;padding:22px 16px}
+.result-big{font-family:"Songti SC","STSong","SimSun",serif;font-size:42px;font-weight:800;color:#9e2b25;line-height:1.1;margin:7px 0 5px}
+.result-card p{font-size:14px;color:#7c6a55;margin:0 0 14px}
+.big-btn{width:100%;border:0;border-radius:12px;padding:12px;font:inherit;font-size:15px;font-weight:700;background:#9e2b25;color:#fff7e9;cursor:pointer;margin-top:8px}
+.big-btn.soft{background:#f6e7cc;color:#7d4d1a}
+.toast{position:fixed;left:50%;bottom:96px;transform:translateX(-50%);background:#3a2a1c;color:#fff7e9;font-size:13px;font-weight:600;padding:8px 14px;border-radius:999px;z-index:50;box-shadow:0 4px 16px rgba(0,0,0,.18);opacity:0;transition:opacity .2s ease;pointer-events:none;white-space:nowrap}
+.toast.show{opacity:1}
+.bottom-nav{position:fixed;left:50%;bottom:0;transform:translateX(-50%);width:100%;max-width:720px;display:flex;background:rgba(255,250,241,.97);border-top:1px solid #e6d7c0;padding:6px 4px calc(6px + env(safe-area-inset-bottom));z-index:40;box-shadow:0 -4px 16px rgba(80,55,30,.07)}
+.nav-btn{flex:1;border:0;background:transparent;font:inherit;color:#a08a72;padding:4px 2px;display:flex;flex-direction:column;align-items:center;gap:1px;cursor:pointer;border-radius:11px}
+.nav-ico{font-size:18px;line-height:1.25}
+.nav-label{font-size:10.5px;font-weight:700;letter-spacing:.3px}
+.nav-btn.active{color:#9e2b25}
+.nav-btn.active .nav-ico{transform:scale(1.06)}
+@media (min-width:600px){#app{padding:22px 20px 0}.hero h1{font-size:32px}.detail-q{font-size:23px}}
+</style>
+</head>
+<body>
+<main id="app"></main>
+<nav class="bottom-nav" id="bottomNav" aria-label="主导航">
+  <button class="nav-btn" data-nav="home"><span class="nav-ico">⌂</span><span class="nav-label">总览</span></button>
+  <button class="nav-btn" data-nav="subjects"><span class="nav-ico">✎</span><span class="nav-label">主观题</span></button>
+  <button class="nav-btn" data-nav="calc"><span class="nav-ico">∑</span><span class="nav-label">计算题</span></button>
+  <button class="nav-btn" data-nav="memory"><span class="nav-ico">✦</span><span class="nav-label">速记</span></button>
+  <button class="nav-btn" data-nav="quiz"><span class="nav-ico">✓</span><span class="nav-label">自测</span></button>
+</nav>
+<div class="toast" id="toast"></div>
+<script>
+/* ================= 数据 ================= */
+var QUESTIONS = [
+{
+ id:'q1',no:'1',topic:'地租',title:'什么是绝对地租？绝对地租是怎样形成的？',
+ idea:'绝对地租＝凭土地所有权收的租，租哪块地都得交。',
+ plain:'地主把地租给农业资本家种。地不管肥不肥、位置好不好，只要想用地，就得先给地主交一笔租，这笔租就是<b>绝对地租</b>。为什么能收？因为土地归地主所有（<b>土地所有权垄断</b>），不交租就别想种。它的来源不是流通中凭空生出来的，而是农业工人创造的剩余价值的一部分：在农业资本有机构成低于社会平均水平的条件下，农产品价值高于生产价格；土地所有权垄断使这部分超额利润不参加社会利润平均化，转成绝对地租。',
+ points:[
+  '含义：土地所有者凭借土地所有权垄断，向租种任何等级土地的农业资本家收取的地租。',
+  '形成原因（根源）：土地所有权垄断。不管哪块地，想租就得交租。',
+  '形成条件：农业资本有机构成低于社会平均资本有机构成，农产品价值高于生产价格；土地所有权垄断阻碍资本自由转入农业，使农产品按价值出售，价值高于生产价格形成的超额利润转化为绝对地租。',
+  '本质：农业雇佣工人创造的剩余价值的一部分，是超过平均利润的超额利润的转化形式；体现土地所有者与农业资本家共同剥削农业工人的关系。',
+  '区分级差地租：级差地租由土地经营权垄断产生，只有优中等地交，以土地等级差别为条件。'
+ ],
+ keywords:['土地所有权垄断','任何等级土地','超额利润转化','农业工人的剩余价值'],
+ mnemonic:'绝对看所有权：不管好地坏地，想种就得交租。',
+ pitfall:'别写成经营权垄断！经营权垄断是级差地租的原因；土地等级差别是级差地租的条件。'
+},
+{
+ id:'q2',no:'2',topic:'平均利润',title:'为什么说平均利润更加掩盖了资本主义剥削关系？',
+ idea:'等量资本拿等量利润，看起来像资本自己在生钱。',
+ plain:'剩余价值本来是工人剩余劳动创造的。但平均利润形成以后，资本家赚多少不看他雇了多少工人，而看他投了多少钱：投一样多的钱，拿一样多的利。利润好像成了全部资本（机器、厂房、原料……）长出来的，工人劳动的作用被藏起来了。',
+ points:[
+  '各部门资本有机构成、周转速度不同，利润率也不同；部门之间竞争引起资本转移，利润率趋于平均，形成平均利润率。',
+  '平均利润率是各部门特殊利润率按在社会总资本中所占比重的加权平均数；平均利润＝预付总资本×平均利润率。',
+  '各部门的利润量不再与本部门剩余价值量一致，而与预付总资本量成比例（等量资本获得等量利润）；价值转化为生产价格（成本价格＋平均利润）。',
+  '这就造成假象：利润似乎来自全部预付资本，而不是剩余价值的转化形式；掩盖了利润的真正来源，也掩盖了必要劳动和剩余劳动的界限。',
+  '实质没有变：全社会平均利润总额＝剩余价值总额，生产价格总额＝价值总额，只是剩余价值在各部门之间重新分配。'
+ ],
+ keywords:['平均利润率','资本转移','等量资本等量利润','生产价格','利润是剩余价值的转化形式'],
+ mnemonic:'投一样多的钱，拿一样多的利——看起来钱生钱，其实总账还是工人创造的剩余价值。',
+ pitfall:'不是剥削消失了，而是被“等量资本等量利润”的外表遮得更严了。'
+},
+{
+ id:'q3',no:'3',topic:'工资',title:'如何理解工资的本质是劳动力的价值或价格，而不是劳动的价值或价格？',
+ idea:'工资买的是“干活的能力”，不是“干出来的活”。',
+ plain:'工人把<b>劳动力</b>（干活的本事、体力和脑力）卖给资本家，换来的钱就是工资。工资表面上是按干活时间、干活数量给钱，好像每一份劳动都拿到了钱；其实工资只是<b>劳动力价值或价格</b>的表现，工人干出来的剩余价值有一部分被资本家无偿拿走了。',
+ points:[
+  '本质：资本主义工资是劳动力价值或价格的转化形式，不是劳动的价值或价格。',
+  '劳动不是商品，没有价值或价格：①说劳动的价值由劳动决定，是循环定义；②劳动在出卖之前不存在，工人先被资本家雇佣才劳动；③如果劳动是商品并按等价交换，资本家付全部劳动报酬就得不到剩余价值，会否定剩余价值规律。',
+  '为什么现象上像“劳动的价格”：工资通常在劳动之后支付；计时工资、计件工资让工人觉得自己得到的是全部劳动的报酬。',
+  '后果：抹掉了必要劳动和剩余劳动、有酬劳动和无酬劳动的界限，好像全部劳动都是有酬的，从而掩盖资本主义剥削关系。',
+  '可补充：基本形式是计时工资和计件工资；工资的本质不因形式变化而改变。'
+ ],
+ keywords:['劳动力≠劳动','劳动力价值或价格','必要劳动与剩余劳动','有酬劳动与无酬劳动'],
+ mnemonic:'买的是力气，不是干活；力气的价才是工资。',
+ pitfall:'原清单第 8 题和第 3 题完全相同，按这一张背就行，别以为是两道不同的题。'
+},
+{
+ id:'q4',no:'4',topic:'市场经济',title:'论过度竞争的资源配置缺陷。',
+ idea:'大家拼命抢市场 → 重复建设、恶性价格战、反而没钱搞创新。',
+ plain:'过度竞争是指企业为了抢市场份额，搞大规模重复投资、恶性低价、过度营销，力度越卷越大。看起来消费者占了便宜，长期看会把行业利润压低，企业没钱搞研发、升级质量，资源也浪费在低水平重复上。',
+ points:[
+  '含义：市场主体为争夺有限市场，超过正常竞争限度，进行重复投资、恶性价格战、过度促销等行为。',
+  '造成重复建设与产能过剩：资源大量涌入同一行业，生产能力闲置，社会资源浪费。',
+  '压低行业利润和积累能力：企业缺少资金搞技术研发、质量改进，甚至可能偷工减料、低价低质。',
+  '资源配置扭曲：过多资源用在营销、渠道争夺而不是生产性创新，竞争效率下降。',
+  '妨碍优胜劣汰和产业升级：低价战拼消耗，优质企业也可能被拖垮，出现“劣币驱逐良币”。',
+  '损害长期利益与经济稳定：加剧经济波动和就业压力，消费者的长期福利也受损害。',
+  '治理方向：完善市场规则和公平竞争审查，反不正当竞争、反垄断；硬化企业预算约束、畅通退出；鼓励创新和差异化竞争，更好发挥政府作用。'
+ ],
+ keywords:['重复建设','产能过剩','恶性价格战','利润与创新','公平竞争与退出机制'],
+ mnemonic:'抢市场别抢成互害：重复建设浪费钱，低价内卷没研发。',
+ pitfall:'这份资料里只给了这道题、没有豆包现成答案，上面是按市场经济一般原理整理的，考试时尽量按老师课件里的表述和例子来答。',
+ note:'来源说明：豆包整理页面中没有“过度竞争”的现成段落，这道题按通用政治经济学/市场经济原理整理。'
+},
+{
+ id:'q5',no:'5',topic:'货币与资本',title:'货币流通公式和资本流通公式的区别是什么？',
+ idea:'W—G—W 为买而卖；G—W—G′ 为卖而买，图的是钱变多。',
+ plain:'商品流通是先把货卖掉换钱，再拿钱买自己需要的东西，终点是得到使用价值不同的商品；资本流通是先用钱买货，再把货卖掉换回更多的钱，终点比起点多了个 ΔG（剩余价值）。',
+ points:[
+  '公式：货币流通（商品流通）W—G—W；资本流通 G—W—G′（G′＝G＋ΔG）。',
+  '顺序不同：前者先卖后买；后者先买后卖。',
+  '起点终点不同：前者起点、终点都是商品，使用价值不同；后者起点、终点都是货币，终点货币量大于起点。',
+  '媒介不同：前者以货币为媒介；后者以商品为媒介。',
+  '内容与目的不同：前者是不同使用价值的交换，为买而卖，满足消费需要；后者是价值的增殖，为卖而买，追求交换价值增加。',
+  '界限不同：前者以满足需要为限，有终点；后者以价值增殖为目的，运动没有界限。',
+  '反映关系不同：简单商品流通体现平等交换；资本流通包含剩余价值的生产与实现（G′＝G＋m），货币转化为资本的前提是劳动力成为商品。'
+ ],
+ keywords:['W—G—W','G—W—G′','为买而卖','为卖而买','货币增殖'],
+ mnemonic:'先卖后买图东西，先买后卖图多钱。',
+ pitfall:'别把两边的 G 当成同一个；G—W—G′ 的 G′ 必须大于 G。'
+},
+{
+ id:'q6',no:'6',topic:'经济危机',title:'为什么说固定资本更新是危机周期性爆发的物质基础？',
+ idea:'危机后大换机器 → 带动复苏；换得太猛 → 生产又过剩。',
+ plain:'经济危机爆发后，企业为了活下去、抢市场，会大规模更新机器设备。买机器、建厂房带来需求，工人就业和收入回升，经济被拉出萧条。可是这一轮大更新又把生产能力推高了，等更新完，生产超过了老百姓有支付能力的需求，下一轮危机又来了。所以固定资本更新是周期反复的“物质基础”，像周期呼吸的节拍器。',
+ points:[
+  '经济危机实质是生产相对过剩；根源是资本主义基本矛盾（生产社会化与资本主义私人占有）；基本矛盾表现为个别企业有组织与社会生产无政府、生产无限扩大与劳动人民有支付能力需求相对缩小。',
+  '再生产周期四个阶段：危机→萧条→复苏→高涨；危机是基础阶段、决定性阶段。',
+  '危机后企业进行大规模固定资本更新：买新设备、用新技术，产生投资需求，带动生产资料生产；工人就业和收入增加，又带动消费资料生产，使经济从萧条走向复苏、高涨。',
+  '固定资本更新同时提高了生产能力和效率，使生产规模进一步扩大；当新的生产能力超过有支付能力的需求时，又为下一次生产过剩危机准备了条件。',
+  '结论：固定资本更新是危机周期性爆发的物质基础，但不是危机根源；根源是资本主义基本矛盾。'
+ ],
+ keywords:['固定资本更新','物质基础','相对过剩','基本矛盾','危机—萧条—复苏—高涨'],
+ mnemonic:'危机后换机器，换出复苏；换完造更多，下一轮过剩。',
+ pitfall:'问根源答基本矛盾，问物质基础答固定资本更新。别把两者对调。'
+},
+{
+ id:'q7',no:'7',topic:'产业资本循环',title:'什么是产业资本循环？为什么说产业资本的循环既是流通过程和生产过程的统一，又是产业资本三种循环形式的统一？',
+ idea:'买→产→卖，钱→产→货，三种形式转起来才叫产业资本。',
+ plain:'产业资本先拿钱买生产资料和劳动力（购买），再组织工人生产出新商品（生产），最后把商品卖出去换回更多的钱（销售）。这三个阶段分别对应货币资本、生产资本、商品资本。它既是生产过程和流通过程合起来的整体（生产创造价值，流通实现价值），又是货币资本循环、生产资本循环、商品资本循环三种形式统一起来的整体。',
+ points:[
+  '含义：产业资本依次经过购买、生产、销售三个阶段，采取货币资本、生产资本、商品资本三种职能形式，完成各自职能，最后回到原来出发点并实现价值增殖的运动。',
+  '三个阶段：购买（G—W，货币资本，为生产做准备）；生产（…P…，生产资本，生产剩余价值）；销售（W′—G′，商品资本，实现价值）。',
+  '为什么是流通过程和生产过程的统一：购买和销售属于流通过程，生产属于生产过程；生产创造剩余价值，流通过程实现剩余价值，二者缺一不可、互相连接。',
+  '为什么是三种循环形式的统一：货币资本循环 G—W…P…W′—G′（强调价值增殖）；生产资本循环 P…W′—G′·G—W…P（强调再生产连续性）；商品资本循环 W′—G′·G—W…P…W′（强调商品实现和消费）。三者各有侧重，但互相联系、互为前提、连续进行。',
+  '连续进行条件：并存性（三种职能形式在空间上同时存在，资本按比例分成三部分）和继起性（每一种形式都依次通过三个阶段），两者互相制约、互为前提。'
+ ],
+ keywords:['三阶段','三种职能形式','生产与流通统一','三种循环形式统一','空间并存、时间继起'],
+ mnemonic:'买产卖三段转，钱产生货三种身份；并存又继起，少一个就卡住。',
+ pitfall:'流通过程不创造剩余价值，只实现剩余价值；剩余价值在生产阶段创造。'
+},
+{
+ id:'q9',no:'9',topic:'级差地租',title:'什么是级差地租？级差地租是怎样形成的？',
+ idea:'地好就多收——级差地租；条件看土地等级，原因看经营权垄断。',
+ plain:'同样种地，地好的（肥沃、离市场近）产量高、成本低。农产品的社会生产价格是按最差的地定的，因为好地不够用，必须把差地也种上。于是好地就能赚到多出来的超额利润，这笔钱交给地主，就是级差地租。',
+ points:[
+  '定义：级差地租是与土地等级相联系的地租形式，是农产品个别生产价格低于社会生产价格的差额所形成的超额利润转化而成的地租。',
+  '条件：土地的等级差别（肥力、地理位置不同，分优、中、劣）；同量资本投在不同等级土地上，劳动生产率和收益不同。',
+  '原因：土地的资本主义经营权垄断。优中等地有限，不能满足社会需要，必须耕优劣等地；农产品社会生产价格由劣等地的个别生产价格决定，于是经营优中等地者能长期稳定获得超额利润，交给土地所有者形成级差地租。',
+  '两种形式：级差地租Ⅰ（由土地肥沃程度和地理位置不同产生的超额利润转化，粗放经营）；级差地租Ⅱ（同一块地连续追加投资、劳动生产率和产量不同产生，集约经营）。',
+  '区分绝对地租：绝对地租是土地所有权垄断产生、租任何地都得交；级差地租是经营权垄断产生、优中等地交。'
+ ],
+ keywords:['土地等级差别（条件）','经营权垄断（原因）','劣等地决定社会生产价格','级差地租Ⅰ、Ⅱ'],
+ mnemonic:'地好才多租，级差；不管好坏都交，绝对。',
+ pitfall:'“条件”和“原因”不要反：条件是土地等级差别，原因是经营权垄断。'
+},
+{
+ id:'q10',no:'10',topic:'生产力与生产关系',title:'生产力与生产关系的关系。',
+ idea:'生产力决定生产关系，生产关系反过来帮或拖。',
+ plain:'生产力是咱们改造自然、获取生活资料的本事（工具、技术、劳动者）；生产关系是生产中人和人的经济关系（谁有生产资料、谁听谁的、怎么分蛋糕）。谁的本事大，谁的关系就得跟着变——生产力决定生产关系；关系合适就促进本事发展，不合适就拖着——生产关系反作用于生产力。',
+ points:[
+  '生产力：人类改造自然、获取物质生活资料的物质力量，包括劳动者、劳动资料、劳动对象；劳动者是主导，生产工具是生产力发展水平的标志。',
+  '生产关系：人们在物质资料生产过程中结成的经济关系，包括生产资料所有制、人们在生产中的地位和相互关系、产品分配关系。',
+  '生产力决定生产关系：生产力的性质和发展水平决定生产关系的性质；生产力的发展变化最终决定生产关系的产生、发展和变革。',
+  '生产关系反作用于生产力：适合生产力状况时促进生产力发展；不适合时阻碍生产力发展。',
+  '二者矛盾运动构成生产方式，生产关系一定要适合生产力状况是社会发展的基本规律；改革调整不适合的生产关系可以解放和发展生产力。'
+ ],
+ keywords:['生产力','生产关系','决定作用','反作用','基本规律'],
+ mnemonic:'本事决定关系，关系反哺本事；合适就加油，不合适就拖后腿。',
+ pitfall:'不要说成“生产关系决定生产力”；决定作用是生产力→生产关系。'
+},
+{
+ id:'q11',no:'11',topic:'社会资本再生产',title:'社会资本简单再生产和扩大再生产的实现条件。',
+ idea:'简单：Ⅰ(v+m)＝Ⅱc；扩大：前提两个“＞”，实现一个“＝”。',
+ plain:'社会总产品要卖得掉、买得到，再生产才能继续。简单再生产规模不变，基本条件是第Ⅰ部类工人工资加剩余价值，正好等于第Ⅱ部类需要的不变资本。扩大再生产要追加生产资料和消费资料，所以先有两个前提“＞”，真正实现时的基本条件是 Ⅰ(v+Δv+m/x)＝Ⅱ(c+Δc)。',
+ points:[
+  '简单再生产基本条件：Ⅰ(v+m)＝Ⅱ(c)。',
+  '简单再生产派生条件：Ⅰ(c+v+m)＝Ⅰ(c)+Ⅱ(c)；Ⅱ(c+v+m)＝Ⅰ(v+m)+Ⅱ(v+m)。',
+  '扩大再生产前提：①Ⅰ(c+v+m)＞Ⅰ(c)+Ⅱ(c)，即Ⅰ(v+m)＞Ⅱ(c)；②Ⅱ(c+v+m)＞Ⅰ(v+m/x)+Ⅱ(v+m/x)，即Ⅱ(c+m−m/x)＞Ⅰ(v+m/x)。',
+  '扩大再生产基本实现条件：Ⅰ(v+Δv+m/x)＝Ⅱ(c+Δc)。',
+  '扩大再生产派生实现条件：Ⅰ(c+v+m)＝Ⅰ(c+Δc)+Ⅱ(c+Δc)；Ⅱ(c+v+m)＝Ⅰ(v+Δv+m/x)+Ⅱ(v+Δv+m/x)。',
+  '符号：m/x 是资本家个人消费的剩余价值；Δc、Δv 是追加的不变资本、可变资本；前提用不等号“＞”，实现条件用等号“＝”。'
+ ],
+ keywords:['Ⅰ(v+m)=Ⅱ(c)','Ⅰ(v+Δv+m/x)=Ⅱ(c+Δc)','前提“＞”','实现“＝”'],
+ mnemonic:'简单对等：Ⅰ的(v+m)配Ⅱ的c；扩大加两样：先追加Δc、Δv，再留老板花的m/x。',
+ pitfall:'扩大再生产的前提用“＞”，实现条件用“＝”；两个前提别漏，尤其是Ⅱ(c+v+m)＞Ⅰ(v+m/x)+Ⅱ(v+m/x)。'
+},
+{
+ id:'q12',no:'12',topic:'剩余价值生产',title:'剩余价值是如何生产出来的？',
+ idea:'工人干活分两段：前一段挣自己的工资，后一段白给老板造剩余价值。',
+ plain:'资本家在市场上买到的不是“劳动”，而是工人的“劳动力”。工人一天干活的时间分成两段：前一段是必要劳动时间，创造的价值等于自己的工资（劳动力价值）；后一段是剩余劳动时间，创造的价值被资本家无偿占有，这就是剩余价值。关键是劳动力使用一天创造的价值，可以大于它一天的价值（工资）。',
+ points:[
+  '前提：劳动力成为商品（劳动者有人身自由；一无所有，只能出卖劳动力）。劳动力商品的价值由维持和再生产劳动力所需生活资料的价值决定；其使用价值就是劳动，能创造出比自身价值更大的价值。',
+  '生产过程二重性：劳动过程（生产使用价值）＋价值增殖过程（超过一定点的价值形成过程）。',
+  '必要劳动时间：再生产劳动力价值（工资），有酬劳动；剩余劳动时间：无偿为资本家生产剩余价值，无酬劳动。',
+  '剩余价值是雇佣工人在剩余劳动时间创造的、被资本家无偿占有的超过劳动力价值的价值；来自可变资本 v，不是全部资本带来的。',
+  '生产方法：绝对剩余价值（延长工作日、提高劳动强度）；相对剩余价值（全社会提高劳动生产率→降低生活资料价值→缩短必要劳动时间）；超额剩余价值（个别企业率先提高劳动生产率，个别价值低于社会价值，是相对剩余价值的起点、特殊形式）。',
+  '剩余价值率：m′＝m/v。'
+ ],
+ keywords:['劳动力成为商品','必要劳动时间','剩余劳动时间','无偿占有','绝对/相对/超额剩余价值'],
+ mnemonic:'前一段挣工资，后一段造剩余；工资买的是劳动力，不是劳动。',
+ pitfall:'剩余价值在生产阶段创造，不是在流通中创造；可变资本才是带来剩余价值的资本。'
+},
+{
+ id:'q13',no:'13',topic:'资本积累',title:'论述资本积聚与资本集中的关系。',
+ idea:'积聚是滚雪球（自己攒），集中是堆雪人（合并别人的）。',
+ plain:'资本积聚是自己把赚来的钱再投进去，像滚雪球，越滚越大，社会总资本跟着变多，但慢。资本集中是把别人已经有的小资本买下来、并起来，像堆雪人，很快就变大，但社会总资本没增加，只是换堆法。两者互相促进。',
+ points:[
+  '资本积聚：个别资本靠剩余价值资本化（自身积累）来增大；是资本积累的直接结果；会增加社会资本总量；速度慢，受社会财富增长程度和资本分散程度限制。',
+  '资本集中：把许多已存在的规模较小的资本合并成较大的资本；不增加社会资本总量；速度快，不受上述两个限制；途径是兼并和联合（如股份公司）。',
+  '联系：资本积聚为集中创造条件（越大越能吞并别人）；集中又加剧积聚（规模越大越能提高生产率、获得更多剩余价值）。',
+  '意义/举例：股份公司、铁路建设——靠积聚要等很久，靠集中转瞬就能完成。'
+ ],
+ keywords:['剩余价值资本化','社会总资本增加','兼并联合','不增加总资本','相互促进'],
+ mnemonic:'积聚滚雪球，集中堆雪人；雪球让总量变多，雪人让少数变快变大。',
+ pitfall:'“增加社会总资本”是积聚，不是集中；集中不增加总资本，只是把已有资本合并。'
+}
+];
+
+var CALCS = [
+{
+ id:'c1',tag:'计算题 1 · 简单再生产',title:'先拆 c、v、m，再算交换总额',
+ q:'某资本主义国家年产品最终用作生产资料的价值为 1200 亿元，用作消费资料的价值为 600 亿元。已知社会生产两大部类的资本有机构成是 4:1。假定不变资本价值一次全部转移到产品中去，m′＝100%。',
+ ask:'求：（1）两大部类不变资本和可变资本各是多少？（2）为进行简单再生产，两大部类之间交换的产品价值总额是多少？',
+ hint:'先别急着看答案：在纸上写 W＝c＋v＋m，再想想 m′＝100% 意味着 m 和 v 什么关系。',
+ steps:[
+  {t:'第 1 步 · 把 c、v、m 的比例找出来',f:'m′＝m/v＝100% ⇒ m＝v；c:v:m＝4:1:1',x:'两大部类都是 c:v＝4:1，m′＝100%。总价值 W＝c＋v＋m，一共是 4＋1＋1＝6 份。注意：不是拿 1200×4/5，因为 m 也要占一份。'},
+  {t:'第 2 步 · 拆第Ⅰ部类（生产资料 1200 亿元）',f:'1200 ÷ 6 ＝ 200',x:'每份 200 亿元：c₁＝800，v₁＝200，m₁＝200。验算：800c＋200v＋200m＝1200。'},
+  {t:'第 3 步 · 拆第Ⅱ部类（消费资料 600 亿元）',f:'600 ÷ 6 ＝ 100',x:'每份 100 亿元：c₂＝400，v₂＝100，m₂＝100。验算：400c＋100v＋100m＝600。第（1）问答案：Ⅰ部类 c＝800、v＝200；Ⅱ部类 c＝400、v＝100。'},
+  {t:'第 4 步 · 套简单再生产实现条件',f:'Ⅰ(v+m)＝Ⅱ(c)',x:'Ⅰ的(v+m)＝200＋200＝400，Ⅱ的 c＝400，正好相等，说明产品能实现。'},
+  {t:'第 5 步 · 算两大部类交换的总额',f:'Ⅰ(200v＋200m)＋Ⅱ(400c)＝400＋400＝800（亿元）',x:'Ⅰ部类要发工资和消费，需要Ⅱ部类的消费资料 400；Ⅱ部类要买生产资料 400。两大部类之间交换的产品价值总额＝800 亿元。'}
+ ]
+},
+{
+ id:'c2',tag:'计算题 2 · 扩大再生产',title:'先分积累，再解 Δc 和 Δv',
+ q:'社会总产品价值构成为：Ⅰ 4000c＋1000v＋1000m＝6000；Ⅱ 1600c＋800v＋800m＝3200。两大部类的积累率均为 25%。',
+ ask:'为实现扩大再生产，如果第一部类追加资本的有机构成为 9:1，那么第二部类追加资本的资本有机构成是多少？',
+ hint:'记住顺序：m 先按积累率切成“追加资本”和“老板花的 m/x”，再把追加资本按 c:v 拆成 Δc、Δv。',
+ steps:[
+  {t:'第 1 步 · 拆第Ⅰ部类的 1000m：先攒钱、再分钱',f:'积累＝1000×25%＝250；m/x＝1000−250＝750',x:'1000m 里 25%用于追加资本＝250；剩下的 750 是资本家个人消费 m/x。追加资本 250 按 9:1 拆：Δc＝250×9/10＝225，Δv＝250×1/10＝25。'},
+  {t:'第 2 步 · 第Ⅱ部类也按 25%积累',f:'Ⅱ的积累＝800×25%＝200 ⇒ Δc₂＋Δv₂＝200',x:'第Ⅱ部类的剩余价值 800 中，200 用于追加资本；但 200 怎么分成 Δc 和 Δv 还不知道，先记住这个和。'},
+  {t:'第 3 步 · 套扩大再生产基本实现条件',f:'Ⅰ(v＋Δv＋m/x)＝Ⅱ(c＋Δc)',x:'左边＝1000v＋25Δv＋750m/x＝1775；右边＝1600c＋Δc。所以 1775＝1600＋Δc ⇒ Δc＝175。这 175 是第Ⅱ部类追加的不变资本。'},
+  {t:'第 4 步 · 求第Ⅱ部类追加的可变资本',f:'Δv＝200−175＝25',x:'第Ⅱ部类追加资本一共 200，其中 Δc＝175，所以 Δv＝25。'},
+  {t:'第 5 步 · 算追加资本的有机构成',f:'Δc:Δv＝175:25＝7:1',x:'所以，第二部类追加资本的资本有机构成为 7:1。'}
+ ]
+}
+];
+
+var QUIZ = [
+ {type:'single',q:'绝对地租形成的原因是（　）。',opts:['土地的资本主义经营权垄断','土地所有权垄断','土地的等级差别','农业资本有机构成提高'],ans:1,why:'绝对地租由土地所有权垄断产生；经营权垄断是级差地租的原因，土地等级差别是级差地租的条件。'},
+ {type:'judge',q:'级差地租产生的原因是土地所有权的垄断。',opts:['正确','错误'],ans:1,why:'错。级差地租产生的原因是土地经营权垄断；土地所有权垄断是绝对地租的原因。'},
+ {type:'single',q:'资本主义工资的本质是（　）。',opts:['劳动的价值或价格','劳动力的价值或价格','劳动力的使用价值','剩余价值的价格'],ans:1,why:'工资是劳动力价值或价格的转化形式，不是劳动的价值或价格。'},
+ {type:'judge',q:'劳动是商品，所以工资是劳动的价值或价格。',opts:['正确','错误'],ans:1,why:'错。劳动不是商品，没有价值或价格；工人出卖的是劳动力。'},
+ {type:'single',q:'商品流通公式和资本流通公式分别是（　）。',opts:['G—W—G′；W—G—W','W—G—W；G—W—G′','W—G—W；W—G—W','G—W—G′；G—W—G′'],ans:1,why:'商品流通 W—G—W（为买而卖）；资本流通 G—W—G′（为卖而买，G′＞G）。'},
+ {type:'judge',q:'在产业资本循环中，剩余价值是在流通过程中创造的。',opts:['正确','错误'],ans:1,why:'错。剩余价值在生产过程中创造，在流通过程中实现。'},
+ {type:'single',q:'平均利润形成后，各部门资本家获得的利润量与（　）成比例。',opts:['本部门工人创造的剩余价值量','本部门工人的数量','本部门预付的总资本量','本部门产品的使用价值量'],ans:2,why:'等量资本获得等量利润；利润量不再与本部门剩余价值量一致，而与预付总资本量成比例。'},
+ {type:'single',q:'生产价格等于（　）。',opts:['成本价格＋平均利润','成本价格＋剩余价值','价值＋平均利润','成本价格＋超额利润'],ans:0,why:'生产价格＝成本价格＋平均利润，是价值的转化形式。'},
+ {type:'single',q:'资本主义经济危机的实质是（　）。',opts:['生产绝对过剩','生产相对过剩','消费不足','货币短缺'],ans:1,why:'相对过剩：不是超过社会实际需要，而是超过劳动人民有支付能力的需求。'},
+ {type:'judge',q:'固定资本更新是资本主义经济危机周期性爆发的根源。',opts:['正确','错误'],ans:1,why:'错。根源是资本主义基本矛盾；固定资本更新是危机周期性爆发的物质基础。'},
+ {type:'single',q:'级差地租形成的条件是（　）。',opts:['土地所有权垄断','土地经营权垄断','土地的等级差别','农业资本有机构成低于工业'],ans:2,why:'条件＝土地等级差别；原因＝土地经营权垄断。别和绝对地租搞混。'},
+ {type:'judge',q:'产业资本循环连续进行的条件是三种职能形式在空间上并存、在时间上继起。',opts:['正确','错误'],ans:0,why:'对。并存性和继起性互为前提、互相制约。'},
+ {type:'single',q:'社会资本简单再生产的基本实现条件是（　）。',opts:['Ⅰ(v+m)＝Ⅱ(c)','Ⅰ(v+m)＞Ⅱ(c)','Ⅰ(v+Δv+m/x)＝Ⅱ(c+Δc)','Ⅱ(c+v+m)＝Ⅰ(c)+Ⅱ(c)'],ans:0,why:'简单再生产基本条件：Ⅰ(v+m)＝Ⅱ(c)。B 是扩大再生产的前提之一，C 是扩大再生产的基本实现条件。'},
+ {type:'single',q:'社会资本扩大再生产的基本实现条件是（　）。',opts:['Ⅰ(v+m)＝Ⅱ(c)','Ⅰ(v+m)＞Ⅱ(c)','Ⅰ(v+Δv+m/x)＝Ⅱ(c+Δc)','Ⅰ(c+v+m)＝Ⅰ(c)+Ⅱ(c)'],ans:2,why:'扩大再生产基本实现条件：Ⅰ(v+Δv+m/x)＝Ⅱ(c+Δc)。'},
+ {type:'judge',q:'资本集中可以增加社会资本总量。',opts:['正确','错误'],ans:1,why:'错。资本集中只是把已有资本合并，不增加社会总资本；资本积聚才会增加社会资本总量。'},
+ {type:'judge',q:'社会资本扩大再生产的前提条件之一是 Ⅰ(v+m)＞Ⅱ(c)。',opts:['正确','错误'],ans:0,why:'对。Ⅰ(v+m)＞Ⅱ(c) 是第一前提；第二前提是 Ⅱ(c+v+m)＞Ⅰ(v+m/x)+Ⅱ(v+m/x)。'},
+ {type:'single',q:'剩余价值率的计算公式是（　）。',opts:['m′＝m/(c+v)','m′＝m/v','m′＝m/c','m′＝v/m'],ans:1,why:'剩余价值率 m′＝剩余价值 m ÷ 可变资本 v，反映剥削程度。'},
+ {type:'judge',q:'生产关系决定生产力，生产力反作用于生产关系。',opts:['正确','错误'],ans:1,why:'错。生产力决定生产关系，生产关系反作用于生产力。'}
+];
+
+/* ================= 状态 ================= */
+var STORE_KEY='zzjj_v1';
+var QUESTIONS_ID={};
+QUESTIONS.forEach(function(q){QUESTIONS_ID[q.id]=q;});
+var saved={};
+try{saved=JSON.parse(localStorage.getItem(STORE_KEY)||'{}')||{};}catch(e){saved={};}
+var mastery=saved.mastery||{};
+var wrong=saved.wrong||[];
+var state={view:'home',filter:'all',openQ:null,maskPoints:false,calcShown:{c1:0,c2:0},quizOrder:[],quizIdx:0,quizAnswers:{},quizDone:false,quizMode:'all'};
+var toastTimer=null;
+
+function save(){try{localStorage.setItem(STORE_KEY,JSON.stringify({mastery:mastery,wrong:wrong}));}catch(e){}}
+function findQ(id){for(var i=0;i<QUESTIONS.length;i++){if(QUESTIONS[i].id===id)return QUESTIONS[i];}return null;}
+function knownCount(){var n=0;QUESTIONS.forEach(function(q){if(mastery[q.id]==='known')n++;});return n;}
+function masteryText(id){var m=mastery[id];if(m==='known')return '已掌握';if(m==='fuzzy')return '有印象';if(m==='unknown')return '还没记住';return '未标记';}
+function masteryClass(id){return mastery[id]||'none';}
+function showToast(msg){var el=document.getElementById('toast');if(!el)return;el.textContent=msg;el.className='toast show';if(toastTimer)clearTimeout(toastTimer);toastTimer=setTimeout(function(){el.className='toast';},1800);}
+function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');}
+
+/* ================= 通用头 ================= */
+function headerHTML(){return '<header class="top"><div class="brand">政治经济学<small>期末通关 · 大白话版</small></div><span class="term-tag">2026 期末</span></header>';}
+
+/* ================= 首页 ================= */
+function renderHome(){
+ var known=knownCount();var pct=Math.round(known/QUESTIONS.length*100);var wrongCount=wrong.length;
+ var h=headerHTML();
+ h+='<section class="hero">';
+ h+='<span class="hero-kicker">大肥鱼整理 · 只背要考的</span>';
+ h+='<h1>先背主观题，<br>再拿下计算题。</h1>';
+ h+='<p>把政治经济学翻译成人话，再用卡片和自测帮你记牢。</p>';
+ h+='<div class="hero-chips"><span>主观题 12 道</span><span>计算题 2 类</span><span>自测 18 题</span></div>';
+ h+='<div class="hero-progress"><div class="progress-label"><span>主观题掌握进度</span><b>'+known+' / '+QUESTIONS.length+'</b></div><div class="bar"><i style="width:'+pct+'%"></i></div></div>';
+ h+='<div class="hero-actions"><button data-nav="subjects">开始背主观题 →</button><button class="ghost" data-nav="calc">看计算题</button></div>';
+ h+='</section>';
+ h+='<section class="card"><h2>这张卷子怎么考</h2>';
+ h+='<div class="exam-row"><span>单项选择题</span><em>15 × 2′</em><b>30 分</b></div>';
+ h+='<div class="exam-row"><span>判断题</span><em>10 × 1′</em><b>10 分</b></div>';
+ h+='<div class="exam-row hot"><span>简答题</span><em>4 × 10′</em><b>40 分</b></div>';
+ h+='<div class="exam-row hot"><span>计算题</span><em>1 × 10′</em><b>10 分</b></div>';
+ h+='<div class="exam-row hot"><span>论述题</span><em>1 × 10′</em><b>10 分</b></div>';
+ h+='<div class="key-banner">主观题（简答＋论述）＋计算题一共 <b>60 分</b>，而且范围就是资料里给的那 12 道主观题和 2 类计算题。先把这 60 分抓牢！</div></section>';
+ h+='<section class="card"><h2>三步复习法</h2><div class="route">';
+ h+='<div class="route-step"><span class="route-num">1</span><div><h4>过 12 道主观题</h4><p>先看「一句话记住」，再读大白话，最后用自己的话说出得分点。会了就点「已掌握」。</p></div></div>';
+ h+='<div class="route-step"><span class="route-num">2</span><div><h4>跟做 2 类计算题</h4><p>拿纸笔先自己算，再点「下一步」一步步对答案。重点练计算题 1 的 c:v:m 拆分和计算题 2 的 Δc、Δv。</p></div></div>';
+ h+='<div class="route-step"><span class="route-num">3</span><div><h4>速记＋自测</h4><p>用「速记」过公式和易混点，再到「自测」查漏；做错的题会自动收进错题本，随时重刷。</p></div></div>';
+ h+='</div></section>';
+ h+='<div class="home-grid">';
+ h+='<button data-nav="memory"><b>速记本</b><small>公式、易混点、考前 10 分钟</small></button>';
+ h+='<button data-nav="quiz"><b>自测 18 题'+(wrongCount?' · 错题 '+wrongCount:'')+'</b><small>单选/判断，答错自动记下</small></button>';
+ h+='</div>';
+ h+='<p class="footnote">范围说明：主观题来自课堂截图清单（第 3、8 题重复，实际 12 道）；计算题只覆盖截图里的 2 类；单选、判断按课堂复习范围准备。资料里没有现成答案的题已注明。</p>';
+ return h;
+}
+
+/* ================= 主观题列表 ================= */
+function renderSubjects(){
+ var known=0,un=0;
+ QUESTIONS.forEach(function(q){if(mastery[q.id]==='known')known++;else un++;});
+ var list=QUESTIONS.filter(function(q){if(state.filter==='known')return mastery[q.id]==='known';if(state.filter==='un')return mastery[q.id]!=='known';return true;});
+ var pct=Math.round(known/QUESTIONS.length*100);
+ var h=headerHTML();
+ h+='<div class="section-head"><h2>主观题</h2><span class="count-pill">12 道 · 原清单 13 条</span></div>';
+ h+='<p class="section-sub">第 3 题和第 8 题完全重复，合并成一张卡。点开卡片看「大白话＋得分点」。</p>';
+ h+='<div class="filter-row">';
+ h+='<button class="chip '+(state.filter==='all'?'active':'')+'" data-filter="all">全部 12</button>';
+ h+='<button class="chip '+(state.filter==='un'?'active':'')+'" data-filter="un">还没掌握 '+un+'</button>';
+ h+='<button class="chip '+(state.filter==='known'?'active':'')+'" data-filter="known">已掌握 '+known+'</button>';
+ h+='</div>';
+ h+='<div class="progress-wrap"><div class="bar"><i style="width:'+pct+'%"></i></div><span>已掌握 '+known+'/'+QUESTIONS.length+'</span></div>';
+ if(!list.length){h+='<div class="card" style="text-align:center;color:#8a7560">这一栏现在没有卡片。先背几题再来看看～</div>';}
+ list.forEach(function(q){
+  var m=masteryClass(q.id);var cls=m==='known'?'known':(m==='fuzzy'?'fuzzy':'unknown');
+  h+='<div class="q-card" role="button" tabindex="0" data-open="'+q.id+'">';
+  h+='<span class="q-num">'+q.no+'</span><div class="q-main">';
+  h+='<div class="q-topic">'+q.topic+'</div>';
+  h+='<div class="q-title">'+q.title+'</div>';
+  h+='<div class="q-meta '+cls+'">'+(m==='known'?'✓ ':m==='fuzzy'?'◐ ':'○ ')+masteryText(q.id)+'</div>';
+  h+='</div><span class="q-arrow">›</span></div>';
+ });
+ h+='<p class="footnote">第 8 题原文与第 3 题完全相同：「如何理解工资的本质是劳动力的价值或价格，而不是劳动的价值或价格？」按第 3 题准备即可。</p>';
+ return h;
+}
+
+/* ================= 主观题详情 ================= */
+function renderDetail(){
+ var q=findQ(state.openQ);
+ if(!q){state.view='subjects';return renderSubjects();}
+ var cur=mastery[q.id]||'';
+ var h=headerHTML();
+ h+='<button class="back-btn" data-action="back-subjects">← 返回主观题</button>';
+ h+='<article class="detail-card">';
+ h+='<div class="detail-top"><span class="q-num big">第 '+q.no+' 题</span><span class="topic-pill">'+q.topic+'</span>'+(q.no==='3'?'<span class="dup-pill">＝ 第 8 题</span>':'')+'</div>';
+ h+='<h1 class="detail-q">'+q.title+'</h1>';
+ h+='<div class="idea"><b>一句话先记：</b>'+q.idea+'</div>';
+ h+='<section class="sec"><div class="sec-h"><h3>大白话</h3></div><p class="plain-text">'+q.plain+'</p></section>';
+ h+='<section class="sec"><div class="sec-h"><h3>答题得分点</h3><button class="mini-btn" data-action="toggle-points">'+(state.maskPoints?'显示答案':'遮住自测')+'</button></div>';
+ if(state.maskPoints){
+  h+='<div class="locked">先别偷看～自己先讲一遍，再点开对答案。<br><button data-action="toggle-points">点我显示得分点</button></div>';
+ }else{
+  h+='<ol class="points-list">';
+  q.points.forEach(function(p){h+='<li>'+p+'</li>';});
+  h+='</ol>';
+ }
+ h+='</section>';
+ h+='<section class="sec"><h3 style="margin:0 0 7px;font-size:15px;color:#6b5540">关键词</h3><div class="kw-row">';
+ q.keywords.forEach(function(k){h+='<span class="kw">'+k+'</span>';});
+ h+='</div></section>';
+ h+='<div class="mnemonic"><b>记忆口诀</b>'+q.mnemonic+'</div>';
+ h+='<div class="pitfall"><b>别踩坑</b>'+q.pitfall+'</div>';
+ if(q.note){h+='<div class="note-box">'+q.note+'</div>';}
+ h+='<div class="mastery-box"><div class="mastery-title">这一题背得怎么样？</div><div class="mastery-row">';
+ h+='<button class="m-btn '+(cur==='unknown'?'active unknown':'')+'" data-master="unknown">还没记住</button>';
+ h+='<button class="m-btn '+(cur==='fuzzy'?'active fuzzy':'')+'" data-master="fuzzy">有印象</button>';
+ h+='<button class="m-btn '+(cur==='known'?'active':'')+'" data-master="known">已掌握</button>';
+ h+='</div></div>';
+ h+='</article>';
+ return h;
+}
+
+/* ================= 计算题 ================= */
+function renderCalc(){
+ var h=headerHTML();
+ h+='<div class="section-head"><h2>计算题</h2><span class="count-pill">2 类 · 先自己算</span></div>';
+ h+='<p class="section-sub">考试只考截图里的这两类。拿纸笔先自己写，再点「下一步」核对过程。</p>';
+ CALCS.forEach(function(c){
+  var shown=state.calcShown[c.id]||0;var total=c.steps.length;
+  h+='<article class="calc-card">';
+  h+='<span class="calc-tag">'+c.tag+'</span>';
+  h+='<h3>'+c.title+'</h3>';
+  h+='<p class="calc-q">'+c.q+'</p>';
+  h+='<div class="data-box">'+c.ask+'</div>';
+  h+='<div class="hint-box">💡 '+c.hint+'</div>';
+  for(var i=0;i<shown;i++){
+   var s=c.steps[i];
+   h+='<div class="step"><div class="step-title">'+s.t+'</div><div class="formula-line">'+s.f+'</div><div class="step-text">'+s.x+'</div></div>';
+  }
+  if(shown<total){
+   h+='<div class="note-box">已显示 '+shown+' / '+total+' 步。先自己算完再往下看哦。</div>';
+  }else{
+   h+='<div class="note-box" style="background:#eef6ef;border-color:#c6ddcb;color:#2c5a3e">✓ 全部 '+total+' 步已显示。能自己从头复述一遍，这道题就稳了。</div>';
+  }
+  h+='<div class="calc-actions">';
+  if(shown<total){h+='<button class="btn-primary" data-calc-next="'+c.id+'">下一步 →</button>';h+='<button class="btn-soft" data-calc-all="'+c.id+'">全部展开</button>';}
+  else{h+='<button class="btn-soft" data-calc-reset="'+c.id+'">从头再做一遍</button>';}
+  h+='</div></article>';
+ });
+ return h;
+}
+
+/* ================= 速记 ================= */
+function renderMemory(){
+ var h=headerHTML();
+ h+='<div class="section-head"><h2>速记本</h2><span class="count-pill">考前翻这里</span></div>';
+ h+='<p class="section-sub">公式、大小关系、易混点，全在这页。背不下来的多瞟几眼。</p>';
+ h+='<section class="card mem-card"><h3>① 简单再生产 · 三个等式</h3>';
+ h+='<div class="formula-item"><div class="label">基本实现条件（最常考）</div><div class="expr">Ⅰ(v + m) = Ⅱ(c)</div><div class="desc">第Ⅰ部类的可变资本＋剩余价值，正好等于第Ⅱ部类的不变资本。</div></div>';
+ h+='<div class="formula-item"><div class="label">派生条件 1</div><div class="expr">Ⅰ(c + v + m) = Ⅰ(c) + Ⅱ(c)</div><div class="desc">第Ⅰ部类全部产品价值＝两大部类不变资本之和。</div></div>';
+ h+='<div class="formula-item"><div class="label">派生条件 2</div><div class="expr">Ⅱ(c + v + m) = Ⅰ(v + m) + Ⅱ(v + m)</div><div class="desc">第Ⅱ部类全部产品价值＝两大部类可变资本＋剩余价值之和。</div></div></section>';
+ h+='<section class="card mem-card"><h3>② 扩大再生产 · 前提和实现</h3>';
+ h+='<div class="formula-item"><div class="label">前提条件（不等式）</div><div class="expr">Ⅰ(c+v+m) &gt; Ⅰ(c)+Ⅱ(c)　即　Ⅰ(v+m) &gt; Ⅱ(c)</div><div class="desc">要有追加的生产资料。</div></div>';
+ h+='<div class="formula-item"><div class="label">前提条件（不等式）</div><div class="expr">Ⅱ(c+v+m) &gt; Ⅰ(v+m/x) + Ⅱ(v+m/x)</div><div class="desc">也就是 Ⅱ(c + m − m/x) &gt; Ⅰ(v + m/x)：要有追加的消费资料。</div></div>';
+ h+='<div class="formula-item"><div class="label">基本实现条件（等式）</div><div class="expr">Ⅰ(v + Δv + m/x) = Ⅱ(c + Δc)</div><div class="desc">第Ⅰ部类的工人工资＋追加可变资本＋资本家消费＝第Ⅱ部类原有不变资本＋追加不变资本。</div></div>';
+ h+='<div class="formula-item"><div class="label">派生实现条件</div><div class="expr">Ⅰ(c+v+m) = Ⅰ(c+Δc) + Ⅱ(c+Δc)</div><div class="expr" style="margin-top:5px">Ⅱ(c+v+m) = Ⅰ(v+Δv+m/x) + Ⅱ(v+Δv+m/x)</div><div class="desc">m/x：资本家个人消费；Δc、Δv：追加的不变资本、可变资本。</div></div></section>';
+ h+='<section class="card mem-card"><h3>③ 四个小概念</h3><ul class="mini-list">';
+ h+='<li><b>资本有机构成</b> ＝ 不变资本 : 可变资本 ＝ <b>c : v</b>。</li>';
+ h+='<li><b>积累率（追加率）</b>：用于追加资本的剩余价值占全部剩余价值的比例。</li>';
+ h+='<li><b>不变资本 &gt; 固定资本</b>（不变资本还包括原材料等流动的不变资本）。</li>';
+ h+='<li><b>可变资本 &lt; 流动资本</b>（流动资本包括可变资本和流动的不变资本）。</li>';
+ h+='</ul></section>';
+ h+='<section class="card mem-card"><h3>④ 资本积聚 vs 资本集中</h3><table class="compare-table"><tr><th></th><th>资本积聚</th><th>资本集中</th></tr><tr><td>怎么变大</td><td>自己攒：剩余价值资本化，滚雪球</td><td>合并别人：兼并、联合，堆雪人</td></tr><tr><td>社会总资本</td><td>增加</td><td>不增加（只是已有资本合并）</td></tr><tr><td>速度</td><td>慢</td><td>快、短时间内集中巨额资本</td></tr><tr><td>限制</td><td>受社会财富增长和资本分散程度限制</td><td>不受这两个限制</td></tr><tr><td>联系</td><td colspan="2">积聚为集中创造条件，集中又加剧积聚，二者互相促进。</td></tr></table></section>';
+ h+='<section class="card mem-card"><h3>⑤ 剩余价值的分配形式</h3><div class="dist-grid"><span class="dist-item">① 产业利润</span><span class="dist-item">② 商业利润</span><span class="dist-item">③ 利息</span><span class="dist-item">④ 银行利润</span><span class="dist-item">⑤ 地租</span></div><p class="footnote" style="margin:9px 0 0">口诀：产、商、利、银、地（产业利润、商业利润、利息、银行利润、地租）。</p></section>';
+ h+='<section class="card mem-card"><h3>⑥ 最容易混的 6 个点</h3><ul class="danger-list">';
+ h+='<li><b>绝对地租：</b>原因＝土地所有权垄断；租任何地都要交。<b>级差地租：</b>条件＝土地等级差别，原因＝土地经营权垄断；只有优中等地交。</li>';
+ h+='<li><b>经济危机：</b>实质＝生产相对过剩；根源＝资本主义基本矛盾；周期性爆发的物质基础＝固定资本更新；四阶段：危机→萧条→复苏→高涨。</li>';
+ h+='<li><b>工资：</b>本质＝劳动力价值或价格，不是劳动的价值或价格。</li>';
+ h+='<li><b>平均利润：</b>等量资本获得等量利润，利润量与本部门剩余价值量不一致，而与预付总资本量成比例，掩盖剥削。</li>';
+ h+='<li><b>货币流通 vs 资本流通：</b>W—G—W 为买而卖；G—W—G′ 为卖而买，图的是价值增殖。</li>';
+ h+='<li><b>扩大再生产：</b>前提用“&gt;”（Ⅰ(v+m)&gt;Ⅱ(c) 等），实现条件用“=”（Ⅰ(v+Δv+m/x)=Ⅱ(c+Δc)）。</li>';
+ h+='</ul></section>';
+ h+='<section class="card mem-card"><h3>⑦ 考前 10 分钟</h3><ul class="danger-list">';
+ h+='<li>分配形式五连：产业利润、商业利润、利息、银行利润、地租。</li>';
+ h+='<li>简单再生产：Ⅰ(v+m)=Ⅱ(c)；扩大再生产：Ⅰ(v+Δv+m/x)=Ⅱ(c+Δc)。</li>';
+ h+='<li>产业资本循环：三阶段×三职能形式；统一＋并存性＋继起性。</li>';
+ h+='<li>剩余价值：生产阶段创造；必要劳动＋剩余劳动；绝对/相对/超额。</li>';
+ h+='<li>计算题别慌：c:v:m 按比例拆；积累率先切 m，再拆 Δc、Δv。</li>';
+ h+='</ul></section>';
+ h+='<p class="footnote">内容依据：《政治经济学考试范围》（2026-12-18）+ 豆包整理的《政治经济学期末通关》。第 4 题“过度竞争”资料里无现成答案，按一般原理整理；考试以老师课件为准。</p>';
+ return h;
+}
+
+/* ================= 自测 ================= */
+function startQuiz(mode){
+ var order=[];
+ if(mode==='wrong'){
+  order=wrong.slice();
+  if(!order.length){showToast('现在没有错题～');return;}
+ }else{
+  for(var i=0;i<QUIZ.length;i++)order.push(i);
+ }
+ state.quizMode=mode;state.quizOrder=order;state.quizIdx=0;state.quizAnswers={};state.quizDone=false;
+}
+function ensureQuiz(){if(!state.quizOrder.length&&!state.quizDone){startQuiz('all');}}
+function quizCorrectInOrder(){
+ var n=0;state.quizOrder.forEach(function(qi){if(state.quizAnswers[qi]===QUIZ[qi].ans)n++;});return n;
+}
+function renderQuiz(){
+ ensureQuiz();
+ var h=headerHTML();
+ if(state.quizDone){
+  var total=state.quizOrder.length;var correct=quizCorrectInOrder();var pct=total?Math.round(correct/total*100):0;
+  h+='<div class="section-head"><h2>自测结果</h2></div>';
+  h+='<section class="card result-card"><div style="font-size:13px;color:#8a7560">本次答对</div><div class="result-big">'+correct+' / '+total+'</div><p>正确率 '+pct+'% · '+(pct>=85?'稳得很，继续保持！':(pct>=60?'再刷一遍错题就更好啦。':'别慌，把错题弄懂就是赚到。'))+'</p>';
+  h+='<button class="big-btn" data-quiz-restart="all">重新全部刷一遍</button>';
+  if(wrong.length){h+='<button class="big-btn soft" data-quiz-restart="wrong">只刷错题（'+wrong.length+' 题）</button>';}
+  else{h+='<p style="font-size:13px;color:#8a7560;margin-top:12px">暂无错题。</p>';}
+  h+='</section>';
+  return h;
+ }
+ var qi=state.quizOrder[state.quizIdx];var q=QUIZ[qi];var picked=state.quizAnswers[qi];var answered=(picked!==undefined);
+ var pct=Math.round((state.quizIdx+(answered?1:0))/state.quizOrder.length*100);
+ h+='<div class="section-head"><h2>自测</h2><span class="count-pill">'+(state.quizMode==='wrong'?'错题重刷':'知识点自测 · 非真题')+'</span></div>';
+ h+='<p class="section-sub">都是从考试范围里提炼的知识点，用来查漏。做错的题会自动进错题本。</p>';
+ h+='<section class="card"><div class="quiz-top"><span class="quiz-type">'+(q.type==='judge'?'判断题':'单选题')+'</span><span class="quiz-count">第 '+(state.quizIdx+1)+' / '+state.quizOrder.length+' 题'+(wrong.length?' · 错题本 '+wrong.length+' 题':'')+'</span></div>';
+ h+='<div class="quiz-progress"><i style="width:'+pct+'%"></i></div>';
+ h+='<div class="quiz-q">'+q.q+'</div>';
+ var letters=['A','B','C','D'];
+ for(var i=0;i<q.opts.length;i++){
+  var cls='opt';
+  if(answered){ if(i===q.ans)cls+=' correct'; else if(i===picked)cls+=' wrong'; else cls+=' dim'; }
+  h+='<button class="'+cls+'" data-quiz-opt="'+i+'">'+(q.type==='judge'?'':'<b>'+letters[i]+'.</b> ')+q.opts[i]+'</button>';
+ }
+ if(answered){
+  var right=(picked===q.ans);
+  h+='<div class="feedback '+(right?'ok':'bad')+'"><b>'+(right?'✓ 答对了':'✕ 答错了，正确答案：'+(q.type==='judge'?(q.ans===0?'正确':'错误'):letters[q.ans]+'. '+q.opts[q.ans]))+'</b>'+q.why+'</div>';
+  h+='<div class="quiz-nav"><button class="btn-primary" data-quiz-next="1">'+(state.quizIdx+1<state.quizOrder.length?'下一题 →':'看结果 →')+'</button></div>';
+ }else{
+  h+='<p class="footnote" style="margin:8px 0 0">点一个选项，马上出对错和解析。</p>';
+ }
+ h+='</section>';
+ return h;
+}
+
+/* ================= 渲染与交互 ================= */
+function setActiveNav(){
+ var map={home:'home',subjects:'subjects',qdetail:'subjects',calc:'calc',memory:'memory',quiz:'quiz'};
+ var active=map[state.view]||'home';
+ var btns=document.querySelectorAll('.nav-btn');
+ for(var i=0;i<btns.length;i++){btns[i].className='nav-btn'+(btns[i].getAttribute('data-nav')===active?' active':'');}
+}
+function render(){
+ var app=document.getElementById('app');
+ if(state.view==='home')app.innerHTML=renderHome();
+ else if(state.view==='subjects')app.innerHTML=renderSubjects();
+ else if(state.view==='qdetail')app.innerHTML=renderDetail();
+ else if(state.view==='calc')app.innerHTML=renderCalc();
+ else if(state.view==='memory')app.innerHTML=renderMemory();
+ else if(state.view==='quiz')app.innerHTML=renderQuiz();
+ else app.innerHTML=renderHome();
+ setActiveNav();
+}
+function goView(v){
+ if(v==='quiz'){if(!state.quizOrder.length&&!state.quizDone){startQuiz('all');}}
+ state.view=v;
+ render();
+ window.scrollTo(0,0);
+}
+function closestEl(el,sel){
+ while(el&&el!==document){if(el.matches&&el.matches(sel))return el;if(el.msMatchesSelector&&el.msMatchesSelector(sel))return el;el=el.parentNode;}
+ return null;
+}
+document.addEventListener('click',function(e){
+ var t=e.target;
+ var nav=closestEl(t,'[data-nav]');
+ if(nav){goView(nav.getAttribute('data-nav'));return;}
+ var filter=closestEl(t,'[data-filter]');
+ if(filter){state.filter=filter.getAttribute('data-filter');render();return;}
+ var open=closestEl(t,'[data-open]');
+ if(open){state.openQ=open.getAttribute('data-open');state.maskPoints=false;state.view='qdetail';render();window.scrollTo(0,0);return;}
+ var action=closestEl(t,'[data-action]');
+ if(action){
+  var a=action.getAttribute('data-action');
+  if(a==='back-subjects'){state.view='subjects';render();window.scrollTo(0,0);return;}
+  if(a==='toggle-points'){state.maskPoints=!state.maskPoints;render();return;}
+ }
+ var master=closestEl(t,'[data-master]');
+ if(master){var v=master.getAttribute('data-master');mastery[state.openQ]=v;save();render();showToast('已标记：'+masteryText(state.openQ));return;}
+ var cn=closestEl(t,'[data-calc-next]');
+ if(cn){var id=cn.getAttribute('data-calc-next');var c=null;CALCS.forEach(function(x){if(x.id===id)c=x;});if(c){state.calcShown[id]=Math.min((state.calcShown[id]||0)+1,c.steps.length);render();}return;}
+ var ca=closestEl(t,'[data-calc-all]');
+ if(ca){var id2=ca.getAttribute('data-calc-all');var c2=null;CALCS.forEach(function(x){if(x.id===id2)c2=x;});if(c2){state.calcShown[id2]=c2.steps.length;render();}return;}
+ var cr=closestEl(t,'[data-calc-reset]');
+ if(cr){state.calcShown[cr.getAttribute('data-calc-reset')]=0;render();return;}
+ var qo=closestEl(t,'[data-quiz-opt]');
+ if(qo){
+  var qi=state.quizOrder[state.quizIdx];
+  if(state.quizAnswers[qi]!==undefined)return;
+  var pick=parseInt(qo.getAttribute('data-quiz-opt'),10);
+  state.quizAnswers[qi]=pick;
+  if(pick===QUIZ[qi].ans){var wi=wrong.indexOf(qi);if(wi>=0)wrong.splice(wi,1);}
+  else{if(wrong.indexOf(qi)<0)wrong.push(qi);}
+  save();render();return;
+ }
+ var qn=closestEl(t,'[data-quiz-next]');
+ if(qn){if(state.quizIdx+1<state.quizOrder.length){state.quizIdx++;}else{state.quizDone=true;}render();window.scrollTo(0,0);return;}
+ var qr=closestEl(t,'[data-quiz-restart]');
+ if(qr){startQuiz(qr.getAttribute('data-quiz-restart'));render();window.scrollTo(0,0);return;}
+});
+document.addEventListener('keydown',function(e){
+ if(e.key==='Enter'||e.key===' '){
+  var open=closestEl(e.target,'[data-open]');
+  if(open){e.preventDefault();state.openQ=open.getAttribute('data-open');state.maskPoints=false;state.view='qdetail';render();window.scrollTo(0,0);}
+ }
+});
+render();
+</script>
+</body>
+</html>
