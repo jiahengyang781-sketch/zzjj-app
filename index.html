@@ -90,6 +90,16 @@ body{margin:0;background:#f4ecdd;color:#2b221b;font-family:-apple-system,BlinkMa
 .pass-list{margin:0;padding-left:21px;color:#4a3422;font-size:14px;line-height:1.78}
 .pass-list li{margin-bottom:4px}
 .pass-list li:last-child{margin-bottom:0}
+.pass-list .hot{color:#c0261c;font-weight:800;background:linear-gradient(transparent 64%,#ffd9cf 64%);padding:0 2px;border-radius:2px}
+.pass-tools{display:flex;align-items:center;gap:6px;margin-left:auto}
+.hot-toggle{border:1px solid #d99a72;background:#fff8ef;color:#a23a1f;border-radius:999px;padding:3px 9px;font:inherit;font-size:12px;font-weight:700;cursor:pointer;white-space:nowrap}
+.hot-toggle.on{background:#b63222;border-color:#b63222;color:#fff}
+.pass-hint{display:flex;align-items:center;gap:6px;font-size:12px;line-height:1.55;color:#9b3b22;background:#fff8ef;border:1px dashed #e5bfa0;border-radius:10px;padding:5px 8px;margin-bottom:8px}
+.pass-dot{display:inline-block;width:9px;height:9px;border-radius:50%;background:#c0261c;flex:0 0 auto}
+.pass-list.red-only li{color:#b3261e;font-weight:800;line-height:1.95;background:#fff9f2;border:1px solid #f1d8c2;border-radius:9px;padding:5px 8px;margin-bottom:6px;list-style:none}
+.pass-list.red-only{padding-left:0}
+.pass-list.red-only .hot{background:#ffe1d8;padding:0 4px}
+.pass-list.red-only .sep{color:#c8a78d;font-weight:400;padding:0 3px}
 .pass-tip{background:#fff8ec;border-top:1px dashed #e2c69c;margin-top:8px;padding-top:8px;font-size:13px;line-height:1.65;color:#7c5b33}
 .sec{margin-top:15px}
 .sec-h{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:7px}
@@ -208,10 +218,10 @@ var QUESTIONS = [
  keywords:['土地所有权垄断','任何等级土地','超额利润转化','农业工人的剩余价值'],
  mnemonic:'绝对看所有权：不管好地坏地，想种就得交租。',
  pass:[
-  '绝对地租是土地所有者凭土地所有权垄断，向租种任何等级土地的农业资本家收取的地租。',
-  '产生的原因：土地所有权垄断；不管好地坏地，想种都得交。',
-  '产生的条件：农业资本有机构成低于社会平均资本有机构成，农产品价值高于生产价格。',
-  '本质：农业工人创造的剩余价值的一部分，是超额利润的转化形式。'
+  '绝对地租是土地所有者凭<span class="hot">土地所有权垄断</span>，向租种<span class="hot">任何等级土地</span>的农业资本家收取的地租。',
+  '产生的原因：<span class="hot">土地所有权垄断</span>；不管好地坏地，想种都得交。',
+  '产生的条件：<span class="hot">农业资本有机构成低于社会平均</span>，<span class="hot">农产品价值高于生产价格</span>。',
+  '本质：<span class="hot">农业工人创造的剩余价值</span>的一部分，是<span class="hot">超额利润的转化形式</span>。'
  ],
  pitfall:'别写成经营权垄断！经营权垄断是级差地租的原因；土地等级差别是级差地租的条件。'
 },
@@ -229,10 +239,10 @@ var QUESTIONS = [
  keywords:['平均利润率','资本转移','等量资本等量利润','生产价格','利润是剩余价值的转化形式'],
  mnemonic:'投一样多的钱，拿一样多的利——看起来钱生钱，其实总账还是工人创造的剩余价值。',
  pass:[
-  '部门之间竞争、资本自由转移，使利润率趋于平均，形成平均利润率；等量资本获得等量利润。',
-  '价值转化为生产价格（成本价格＋平均利润），利润表现为全部预付资本的产物，不再表现为剩余价值的转化形式。',
-  '这就造成利润来自资本本身的假象，掩盖了剩余价值的真正来源和资本主义剥削关系。',
-  '实质上，全社会平均利润总额仍等于剩余价值总额，剥削并没有消失，只是剩余价值在各部门之间重新分配。'
+  '部门之间竞争、<span class="hot">资本自由转移</span>，使利润率趋于平均，形成<span class="hot">平均利润率</span>；<span class="hot">等量资本获得等量利润</span>。',
+  '价值转化为<span class="hot">生产价格</span>（成本价格＋平均利润），利润表现为<span class="hot">全部预付资本的产物</span>，不再表现为剩余价值的转化形式。',
+  '这就造成<span class="hot">利润来自资本本身的假象</span>，掩盖了<span class="hot">剩余价值的真正来源</span>和资本主义剥削关系。',
+  '实质上，全社会<span class="hot">平均利润总额仍等于剩余价值总额</span>，剥削并没有消失，只是剩余价值在各部门之间<span class="hot">重新分配</span>。'
  ],
  pitfall:'不是剥削消失了，而是被“等量资本等量利润”的外表遮得更严了。'
 },
@@ -250,9 +260,9 @@ var QUESTIONS = [
  keywords:['劳动力≠劳动','劳动力价值或价格','必要劳动与剩余劳动','有酬劳动与无酬劳动'],
  mnemonic:'买的是力气，不是干活；力气的价才是工资。',
  pass:[
-  '资本主义工资的本质是劳动力价值或价格的转化形式，不是劳动的价值或价格。',
-  '劳动不是商品，没有价值或价格；工人出卖的是劳动力，劳动是在出卖劳动力之后才进行的。',
-  '工资表面上像全部劳动的报酬，抹掉了必要劳动和剩余劳动、有酬劳动和无酬劳动的界限，掩盖了资本主义剥削关系。'
+  '资本主义工资的本质是<span class="hot">劳动力价值或价格的转化形式</span>，不是<span class="hot">劳动的价值或价格</span>。',
+  '<span class="hot">劳动不是商品</span>，没有价值或价格；工人出卖的是<span class="hot">劳动力</span>，劳动是在出卖劳动力之后才进行的。',
+  '工资表面上像<span class="hot">全部劳动的报酬</span>，抹掉了<span class="hot">必要劳动和剩余劳动</span>、<span class="hot">有酬劳动和无酬劳动</span>的界限，掩盖了资本主义剥削关系。'
  ],
  pitfall:'原清单第 8 题和第 3 题完全相同，按这一张背就行，别以为是两道不同的题。'
 },
@@ -272,10 +282,10 @@ var QUESTIONS = [
  keywords:['重复建设','产能过剩','恶性价格战','利润与创新','公平竞争与退出机制'],
  mnemonic:'抢市场别抢成互害：重复建设浪费钱，低价内卷没研发。',
  pass:[
-  '过度竞争是企业为了争夺有限市场，进行重复投资、恶性价格战、过度促销等超过正常限度的竞争行为。',
-  '它造成重复建设和产能过剩，大量资源浪费，行业利润被压低，企业缺乏资金搞研发和升级。',
-  '还会扭曲资源配置，妨碍优胜劣汰和产业升级，长期损害消费者利益和经济稳定。',
-  '治理要完善公平竞争规则，反对不正当竞争，畅通退出机制，鼓励创新和差异化竞争。'
+  '过度竞争是企业为了争夺有限市场，进行<span class="hot">重复投资</span>、<span class="hot">恶性价格战</span>、过度促销等超过正常限度的竞争行为。',
+  '它造成<span class="hot">重复建设</span>和<span class="hot">产能过剩</span>，大量资源浪费，行业利润被压低，企业缺乏资金搞研发和升级。',
+  '还会<span class="hot">扭曲资源配置</span>，<span class="hot">妨碍优胜劣汰和产业升级</span>，长期损害消费者利益和经济稳定。',
+  '治理要<span class="hot">完善公平竞争规则</span>，反对不正当竞争，<span class="hot">畅通退出机制</span>，鼓励创新和差异化竞争。'
  ],
  passNote:'这题的保底版是按市场经济一般原理整理的，资料里没有老师现成答案；老师课件如果有原话，优先按老师表述写。',
  pitfall:'这份资料里只给了这道题、没有豆包现成答案，上面是按市场经济一般原理整理的，考试时尽量按老师课件里的表述和例子来答。',
@@ -297,9 +307,9 @@ var QUESTIONS = [
  keywords:['W—G—W','G—W—G′','为买而卖','为卖而买','货币增殖'],
  mnemonic:'先卖后买图东西，先买后卖图多钱。',
  pass:[
-  '货币流通（商品流通）公式是 W—G—W：先卖后买，为买而卖，目的是满足消费需要，以货币为媒介。',
-  '资本流通公式是 G—W—G′：先买后卖，为卖而买，目的是价值增殖，以商品为媒介。',
-  '前者起点和终点都是商品，有终点；后者起点和终点都是货币，G′＝G＋ΔG 且大于 G，运动没有界限。'
+  '货币流通（商品流通）公式是 <span class="hot">W—G—W</span>：先卖后买，<span class="hot">为买而卖</span>，目的是满足消费需要，以<span class="hot">货币为媒介</span>。',
+  '资本流通公式是 <span class="hot">G—W—G′</span>：先买后卖，<span class="hot">为卖而买</span>，目的是<span class="hot">价值增殖</span>，以<span class="hot">商品为媒介</span>。',
+  '前者起点和终点都是商品，有终点；后者起点和终点都是货币，<span class="hot">G′＝G＋ΔG 且大于 G</span>，运动没有界限。'
  ],
  pitfall:'别把两边的 G 当成同一个；G—W—G′ 的 G′ 必须大于 G。'
 },
@@ -317,10 +327,10 @@ var QUESTIONS = [
  keywords:['固定资本更新','物质基础','相对过剩','基本矛盾','危机—萧条—复苏—高涨'],
  mnemonic:'危机后换机器，换出复苏；换完造更多，下一轮过剩。',
  pass:[
-  '经济危机的实质是生产相对过剩，根源是资本主义基本矛盾。',
-  '危机爆发后，企业为生存和竞争会大规模更新固定资本，带动生产资料生产、就业和收入增加，推动经济由萧条转向复苏和高涨。',
-  '但固定资本更新会提高生产能力，使生产再次超过劳动人民有支付能力的需求，为下一次危机准备条件。',
-  '所以固定资本更新是危机周期性爆发的物质基础，但它不是危机的根源。'
+  '经济危机的实质是<span class="hot">生产相对过剩</span>，根源是<span class="hot">资本主义基本矛盾</span>。',
+  '危机爆发后，企业为生存和竞争会<span class="hot">大规模更新固定资本</span>，带动生产资料生产、就业和收入增加，推动经济由<span class="hot">萧条转向复苏和高涨</span>。',
+  '但固定资本更新会<span class="hot">提高生产能力</span>，使生产再次超过劳动人民<span class="hot">有支付能力的需求</span>，为下一次危机准备条件。',
+  '所以<span class="hot">固定资本更新</span>是危机周期性爆发的<span class="hot">物质基础</span>，但它<span class="hot">不是危机的根源</span>。'
  ],
  pitfall:'问根源答基本矛盾，问物质基础答固定资本更新。别把两者对调。'
 },
@@ -338,10 +348,10 @@ var QUESTIONS = [
  keywords:['三阶段','三种职能形式','生产与流通统一','三种循环形式统一','空间并存、时间继起'],
  mnemonic:'买产卖三段转，钱产生货三种身份；并存又继起，少一个就卡住。',
  pass:[
-  '产业资本循环是指产业资本依次经过购买、生产、销售三个阶段，采取货币资本、生产资本、商品资本三种职能形式，最后回到原出发点并实现价值增殖的运动。',
-  '购买和销售属于流通过程，生产属于生产过程；生产创造剩余价值，流通实现剩余价值，二者缺一不可，所以是生产过程和流通过程的统一。',
-  '货币资本循环、生产资本循环、商品资本循环三种形式各有侧重，但互相联系、互为前提，统一在连续运动中，所以是三种循环形式的统一。',
-  '产业资本循环连续进行的条件是：三种职能形式在空间上并存、在时间上继起。'
+  '产业资本循环是指产业资本依次经过<span class="hot">购买、生产、销售三个阶段</span>，采取<span class="hot">货币资本、生产资本、商品资本三种职能形式</span>，最后回到原出发点并实现<span class="hot">价值增殖</span>的运动。',
+  '购买和销售属于<span class="hot">流通过程</span>，生产属于<span class="hot">生产过程</span>；生产创造剩余价值，流通实现剩余价值，二者缺一不可，所以是<span class="hot">生产过程和流通过程的统一</span>。',
+  '<span class="hot">货币资本循环、生产资本循环、商品资本循环</span>三种形式各有侧重，但互相联系、互为前提，统一在连续运动中，所以是<span class="hot">三种循环形式的统一</span>。',
+  '产业资本循环连续进行的条件是：三种职能形式在<span class="hot">空间上并存</span>、在<span class="hot">时间上继起</span>。'
  ],
  pitfall:'流通过程不创造剩余价值，只实现剩余价值；剩余价值在生产阶段创造。'
 },
@@ -359,10 +369,10 @@ var QUESTIONS = [
  keywords:['土地等级差别（条件）','经营权垄断（原因）','劣等地决定社会生产价格','级差地租Ⅰ、Ⅱ'],
  mnemonic:'地好才多租，级差；不管好坏都交，绝对。',
  pass:[
-  '级差地租是与土地等级相联系的地租，是农产品个别生产价格低于社会生产价格形成的超额利润转化而成的地租。',
-  '形成的条件是土地的等级差别（肥沃程度、地理位置不同）；形成的原因是土地的资本主义经营权垄断。',
-  '优中等地有限，必须利用劣等地，社会生产价格由劣等地决定，经营优中等地者可长期稳定得到超额利润，交给土地所有者就成为级差地租。',
-  '形式：级差地租Ⅰ和级差地租Ⅱ。'
+  '级差地租是与<span class="hot">土地等级相联系</span>的地租，是<span class="hot">农产品个别生产价格低于社会生产价格</span>形成的<span class="hot">超额利润</span>转化而成的地租。',
+  '形成的条件是<span class="hot">土地的等级差别</span>（肥沃程度、地理位置不同）；形成的原因是<span class="hot">土地的资本主义经营权垄断</span>。',
+  '优中等地有限，必须利用劣等地，<span class="hot">社会生产价格由劣等地决定</span>，经营优中等地者可长期稳定得到<span class="hot">超额利润</span>，交给土地所有者就成为级差地租。',
+  '形式：<span class="hot">级差地租Ⅰ</span>和<span class="hot">级差地租Ⅱ</span>。'
  ],
  pitfall:'“条件”和“原因”不要反：条件是土地等级差别，原因是经营权垄断。'
 },
@@ -380,9 +390,9 @@ var QUESTIONS = [
  keywords:['生产力','生产关系','决定作用','反作用','基本规律'],
  mnemonic:'本事决定关系，关系反哺本事；合适就加油，不合适就拖后腿。',
  pass:[
-  '生产力决定生产关系：生产力的性质和发展水平决定生产关系的性质，生产力的发展变化最终决定生产关系的变革。',
-  '生产关系反作用于生产力：生产关系适合生产力状况时促进生产力发展，不适合时阻碍生产力发展。',
-  '生产关系一定要适合生产力状况是社会发展的基本规律；改革调整不适合的生产关系，可以解放和发展生产力。'
+  '<span class="hot">生产力决定生产关系</span>：生产力的性质和发展水平决定生产关系的性质，生产力的发展变化最终决定生产关系的变革。',
+  '<span class="hot">生产关系反作用于生产力</span>：生产关系适合生产力状况时<span class="hot">促进</span>生产力发展，不适合时<span class="hot">阻碍</span>生产力发展。',
+  '<span class="hot">生产关系一定要适合生产力状况</span>是社会发展的<span class="hot">基本规律</span>；改革调整不适合的生产关系，可以解放和发展生产力。'
  ],
  pitfall:'不要说成“生产关系决定生产力”；决定作用是生产力→生产关系。'
 },
@@ -401,11 +411,11 @@ var QUESTIONS = [
  keywords:['Ⅰ(v+m)=Ⅱ(c)','Ⅰ(v+Δv+m/x)=Ⅱ(c+Δc)','前提“＞”','实现“＝”'],
  mnemonic:'简单对等：Ⅰ的(v+m)配Ⅱ的c；扩大加两样：先追加Δc、Δv，再留老板花的m/x。',
  pass:[
-  '简单再生产的基本实现条件：Ⅰ(v+m)＝Ⅱ(c)。',
-  '简单再生产的派生条件：Ⅰ(c+v+m)＝Ⅰ(c)+Ⅱ(c)；Ⅱ(c+v+m)＝Ⅰ(v+m)+Ⅱ(v+m)。',
-  '扩大再生产的前提条件：①Ⅰ(v+m)＞Ⅱ(c)；②Ⅱ(c+v+m)＞Ⅰ(v+m/x)+Ⅱ(v+m/x)。',
-  '扩大再生产的基本实现条件：Ⅰ(v+Δv+m/x)＝Ⅱ(c+Δc)。',
-  '扩大再生产的派生实现条件：Ⅰ(c+v+m)＝Ⅰ(c+Δc)+Ⅱ(c+Δc)；Ⅱ(c+v+m)＝Ⅰ(v+Δv+m/x)+Ⅱ(v+Δv+m/x)。'
+  '简单再生产的基本实现条件：<span class="hot">Ⅰ(v+m)＝Ⅱ(c)</span>。',
+  '简单再生产的派生条件：<span class="hot">Ⅰ(c+v+m)＝Ⅰ(c)+Ⅱ(c)</span>；<span class="hot">Ⅱ(c+v+m)＝Ⅰ(v+m)+Ⅱ(v+m)</span>。',
+  '扩大再生产的前提条件：①<span class="hot">Ⅰ(v+m)＞Ⅱ(c)</span>；②<span class="hot">Ⅱ(c+v+m)＞Ⅰ(v+m/x)+Ⅱ(v+m/x)</span>。',
+  '扩大再生产的基本实现条件：<span class="hot">Ⅰ(v+Δv+m/x)＝Ⅱ(c+Δc)</span>。',
+  '扩大再生产的派生实现条件：<span class="hot">Ⅰ(c+v+m)＝Ⅰ(c+Δc)+Ⅱ(c+Δc)</span>；<span class="hot">Ⅱ(c+v+m)＝Ⅰ(v+Δv+m/x)+Ⅱ(v+Δv+m/x)</span>。'
  ],
  passTip:'实在记不全：先写简单再生产基本条件 Ⅰ(v+m)＝Ⅱ(c)，再写扩大再生产的两个前提和基本实现条件；派生条件能补就补。',
  pitfall:'扩大再生产的前提用“＞”，实现条件用“＝”；两个前提别漏，尤其是Ⅱ(c+v+m)＞Ⅰ(v+m/x)+Ⅱ(v+m/x)。'
@@ -425,10 +435,10 @@ var QUESTIONS = [
  keywords:['劳动力成为商品','必要劳动时间','剩余劳动时间','无偿占有','绝对/相对/超额剩余价值'],
  mnemonic:'前一段挣工资，后一段造剩余；工资买的是劳动力，不是劳动。',
  pass:[
-  '前提：劳动力成为商品；资本家在市场上购买的是劳动力，不是劳动。',
-  '工人的劳动时间分为必要劳动时间和剩余劳动时间：必要劳动时间再生产劳动力价值（工资），剩余劳动时间无偿为资本家生产剩余价值。',
-  '剩余价值是雇佣工人在剩余劳动时间创造的、被资本家无偿占有的超过劳动力价值的价值，它来自可变资本，不是在流通中产生的。',
-  '生产方法：绝对剩余价值、相对剩余价值和超额剩余价值；剩余价值率 m′＝m/v。'
+  '前提：<span class="hot">劳动力成为商品</span>；资本家在市场上购买的是<span class="hot">劳动力</span>，不是<span class="hot">劳动</span>。',
+  '工人的劳动时间分为<span class="hot">必要劳动时间</span>和<span class="hot">剩余劳动时间</span>：必要劳动时间再生产劳动力价值（工资），剩余劳动时间<span class="hot">无偿</span>为资本家生产剩余价值。',
+  '剩余价值是雇佣工人在剩余劳动时间创造的、被资本家<span class="hot">无偿占有</span>的、超过劳动力价值的价值，它来自<span class="hot">可变资本</span>，不是在流通中产生的。',
+  '生产方法：<span class="hot">绝对剩余价值、相对剩余价值和超额剩余价值</span>；剩余价值率 <span class="hot">m′＝m/v</span>。'
  ],
  pitfall:'剩余价值在生产阶段创造，不是在流通中创造；可变资本才是带来剩余价值的资本。'
 },
@@ -445,9 +455,9 @@ var QUESTIONS = [
  keywords:['剩余价值资本化','社会总资本增加','兼并联合','不增加总资本','相互促进'],
  mnemonic:'积聚滚雪球，集中堆雪人；雪球让总量变多，雪人让少数变快变大。',
  pass:[
-  '资本积聚是单个资本靠剩余价值资本化来增大，是资本积累的直接结果；它会增加社会资本总量，但速度较慢。',
-  '资本集中是把已有的规模较小的资本合并成较大的资本，通过兼并、联合（如股份公司）实现；它不增加社会资本总量，但速度快、能在短时间内集中巨额资本。',
-  '二者相互促进：资本积聚为资本集中创造条件，资本集中又能提高生产率和竞争力，反过来加剧资本积聚。'
+  '资本积聚是单个资本靠<span class="hot">剩余价值资本化</span>来增大，是资本积累的直接结果；它会<span class="hot">增加社会资本总量</span>，但速度较慢。',
+  '资本集中是把已有的规模较小的资本合并成较大的资本，通过<span class="hot">兼并、联合</span>（如股份公司）实现；它<span class="hot">不增加社会资本总量</span>，但速度快、能在短时间内集中巨额资本。',
+  '二者<span class="hot">相互促进</span>：资本积聚为资本集中创造条件，资本集中又能提高生产率和竞争力，反过来加剧资本积聚。'
  ],
  pitfall:'“增加社会总资本”是积聚，不是集中；集中不增加总资本，只是把已有资本合并。'
 }
@@ -511,7 +521,7 @@ var saved={};
 try{saved=JSON.parse(localStorage.getItem(STORE_KEY)||'{}')||{};}catch(e){saved={};}
 var mastery=saved.mastery||{};
 var wrong=saved.wrong||[];
-var state={view:'home',filter:'all',openQ:null,maskPoints:false,calcShown:{c1:0,c2:0},quizOrder:[],quizIdx:0,quizAnswers:{},quizDone:false,quizMode:'all'};
+var state={view:'home',filter:'all',openQ:null,maskPoints:false,redOnly:false,calcShown:{c1:0,c2:0},quizOrder:[],quizIdx:0,quizAnswers:{},quizDone:false,quizMode:'all'};
 var toastTimer=null;
 
 function save(){try{localStorage.setItem(STORE_KEY,JSON.stringify({mastery:mastery,wrong:wrong}));}catch(e){}}
@@ -597,9 +607,18 @@ function renderDetail(){
  h+='<div class="detail-top"><span class="q-num big">第 '+q.no+' 题</span><span class="topic-pill">'+q.topic+'</span>'+(q.no==='3'?'<span class="dup-pill">＝ 第 8 题</span>':'')+'</div>';
  h+='<h1 class="detail-q">'+q.title+'</h1>';
  h+='<div class="idea"><b>一句话先记：</b>'+q.idea+'</div>';
- h+='<section class="pass-box"><div class="pass-head"><span class="pass-badge">🎯 考试保底版</span><span class="pass-sub">只求拿基础分：这几句先背下来，考场上分点写</span></div>';
- h+='<ol class="pass-list">';
- q.pass.forEach(function(p){h+='<li>'+p+'</li>';});
+ h+='<section class="pass-box"><div class="pass-head"><span class="pass-badge">🎯 考试保底版</span><span class="pass-sub">只求拿基础分：红词是提示，看词回想整句</span><span class="pass-tools"><button class="hot-toggle'+(state.redOnly?' on':'')+'" data-action="toggle-red">'+(state.redOnly?'看完整句子':'只看红词')+'</button></span></div>';
+ h+='<div class="pass-hint"><span class="pass-dot"></span><span>先看红词，嘴里把整句说出来；想不起来再点「看完整句子」对照。</span></div>';
+ h+='<ol class="pass-list'+(state.redOnly?' red-only':'')+'">';
+ q.pass.forEach(function(p){
+  if(state.redOnly){
+   var words=[];var m;var re=/<span class="hot">(.*?)<\/span>/g;
+   while((m=re.exec(p))){words.push('<span class="hot">'+m[1]+'</span>');}
+   h+='<li>'+words.join('<span class="sep"> · </span>')+'</li>';
+  }else{
+   h+='<li>'+p+'</li>';
+  }
+ });
  h+='</ol>';
  if(q.passTip){h+='<div class="pass-tip">'+q.passTip+'</div>';}
  if(q.passNote){h+='<div class="pass-tip">'+q.passNote+'</div>';}
@@ -793,6 +812,7 @@ document.addEventListener('click',function(e){
   var a=action.getAttribute('data-action');
   if(a==='back-subjects'){state.view='subjects';render();window.scrollTo(0,0);return;}
   if(a==='toggle-points'){state.maskPoints=!state.maskPoints;render();return;}
+  if(a==='toggle-red'){state.redOnly=!state.redOnly;render();return;}
  }
  var master=closestEl(t,'[data-master]');
  if(master){var v=master.getAttribute('data-master');mastery[state.openQ]=v;save();render();showToast('已标记：'+masteryText(state.openQ));return;}
